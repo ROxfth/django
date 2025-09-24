@@ -1,0 +1,3 @@
+python -m django startproject имя проекта  - джанго создаст новый проект с дефолтными папками
+python manage.py runserver - запуск проекта через manage.py
+
