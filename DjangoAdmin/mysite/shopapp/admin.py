@@ -41,7 +41,7 @@ class ProductAdmin(admin.ModelAdmin, ExportAsCSVMixin):
         }),
         ('Price options', {  # добавляет вкладку скрыть-раскрыть
             'fields': ('price', 'discount'),
-            'classes': ('collapse', 'wide'),  # 'collapse - дает возможность скрыть поле, 'wide' - сдвигает данные к центру
+            'classes': ('collapse', 'wide'),  # 'collapse - дает возможность скрыть поле, 'wide' - сдвигает к центру
         }),
         ('Extra options', {
             'fields': ('archived',),
