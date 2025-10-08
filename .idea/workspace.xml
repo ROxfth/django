@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7011ee7c-5813-46fe-b648-f064941259bc" name="Changes" comment="homework is done">
+      <change beforePath="$PROJECT_DIR$/DjangoAdmin/mysite/shopapp/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/DjangoAdmin/mysite/shopapp/admin.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="new_test_branch" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="33919SZIPpAd9NMoR3MBsZFqNk6" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "/home/mrm/develop/python_django/DjangoAdmin/mysite",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.jetbrains.python.templateLanguages.PyTemplateLanguageModulesConfigurable",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/DjangoAdmin/mysite" />
+      <recent name="$PROJECT_DIR$/5.6/mysite/requestdataapp" />
+      <recent name="$PROJECT_DIR$/5.6" />
+      <recent name="$PROJECT_DIR$/DjangoAdmin" />
+      <recent name="$PROJECT_DIR$/DatabaseAndModels" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/DjangoAdmin/mysite" />
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/LinuxIntro" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-50da183f06c8-2887949eec09-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-233.13135.95" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7011ee7c-5813-46fe-b648-f064941259bc" name="Changes" comment="" />
+      <created>1758714322035</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1758714322035</updated>
+      <workItem from="1758714323138" duration="11607000" />
+      <workItem from="1758789235136" duration="11515000" />
+      <workItem from="1758876296389" duration="3031000" />
+      <workItem from="1759132818724" duration="8807000" />
+      <workItem from="1759304097431" duration="16070000" />
+      <workItem from="1759394048666" duration="4822000" />
+      <workItem from="1759735971432" duration="15567000" />
+      <workItem from="1759822775263" duration="19334000" />
+      <workItem from="1759909378412" duration="3197000" />
+    </task>
+    <task id="LOCAL-00001" summary="add file hello_world">
+      <option name="closed" value="true" />
+      <created>1758719198543</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1758719198543</updated>
+    </task>
+    <task id="LOCAL-00002" summary="add file .gitignore">
+      <option name="closed" value="true" />
+      <created>1758721869739</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1758721869739</updated>
+    </task>
+    <task id="LOCAL-00003" summary="add first project django">
+      <option name="closed" value="true" />
+      <created>1758722626449</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1758722626449</updated>
+    </task>
+    <task id="LOCAL-00004" summary="update requirements.txt">
+      <option name="closed" value="true" />
+      <created>1758722810830</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1758722810830</updated>
+    </task>
+    <task id="LOCAL-00005" summary="project transfer">
+      <option name="closed" value="true" />
+      <created>1758789424007</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1758789424007</updated>
+    </task>
+    <task id="LOCAL-00006" summary="project transfer">
+      <option name="closed" value="true" />
+      <created>1758789583707</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1758789583707</updated>
+    </task>
+    <task id="LOCAL-00007" summary="homework is done">
+      <option name="closed" value="true" />
+      <created>1759134372894</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1759134372894</updated>
+    </task>
+    <task id="LOCAL-00008" summary="homework is done">
+      <option name="closed" value="true" />
+      <created>1759304249623</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1759304249623</updated>
+    </task>
+    <task id="LOCAL-00009" summary="homework is done">
+      <option name="closed" value="true" />
+      <created>1759304323961</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1759304323961</updated>
+    </task>
+    <task id="LOCAL-00010" summary="homework is done">
+      <option name="closed" value="true" />
+      <created>1759407811279</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1759407811279</updated>
+    </task>
+    <task id="LOCAL-00011" summary="homework is done">
+      <option name="closed" value="true" />
+      <created>1759408123659</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1759408123659</updated>
+    </task>
+    <task id="LOCAL-00012" summary="homework is done">
+      <option name="closed" value="true" />
+      <created>1759760233905</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1759760233905</updated>
+    </task>
+    <task id="LOCAL-00013" summary="homework is done">
+      <option name="closed" value="true" />
+      <created>1759912455788</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1759912455788</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="add file hello_world" />
+    <MESSAGE value="add file .gitignore" />
+    <MESSAGE value="add first project django" />
+    <MESSAGE value="update requirements.txt" />
+    <MESSAGE value="project transfer" />
+    <MESSAGE value="homework is done" />
+    <option name="LAST_COMMIT_MESSAGE" value="homework is done" />
+  </component>
+</project>
