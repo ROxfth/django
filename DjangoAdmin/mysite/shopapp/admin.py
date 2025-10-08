@@ -23,16 +23,6 @@ def merc_unarchived(modeladmin: admin.ModelAdmin, request: HttpRequest, queryset
     queryset.update(archived=False)
 
 
-# # 1 способ
-# class ProductAdmin(admin.ModelAdmin):
-#     list_display = 'pk', 'name', 'description', 'price', 'discount'  # отображение описания в административной панели
-#     list_display_links = 'pk', 'name'  # чтобы имя стало активной ссылкой
-#
-#
-# admin.site.register(Product, ProductAdmin)  # регистрация модели в административной панели
-
-
-# 2 способ
 @admin.register(Product)
 class ProductAdmin(admin.ModelAdmin, ExportAsCSVMixin):
     actions = [
@@ -41,7 +31,6 @@ class ProductAdmin(admin.ModelAdmin, ExportAsCSVMixin):
         'export_csv',
     ]
     inlines = [OrderInline]
-    # list_display = 'pk', 'name', 'description', 'price', 'discount'  # отображение описания в административной панели
     list_display = 'pk', 'name', 'description_short', 'price', 'discount', 'archived'
     list_display_links = 'pk', 'name'  # чтобы имя стало активной ссылкой
     ordering = ('name', '-pk')  # сортировка name - по возрастанию, pk - по убыванию
@@ -70,11 +59,6 @@ class ProductAdmin(admin.ModelAdmin, ExportAsCSVMixin):
         return obj.description[:48] + '...'  # сокращает длину текста до 48 символов + ...
 
 
-# отображение через TabularInline
-# class ProductInline(admin.TabularInline):
-#     model = Order.products.through  # through - что продукты нужно вытащить через заказ
-
-
 # отображение через StackedInline
 class ProductInline(admin.StackedInline):
     model = Order.products.through
@@ -86,7 +70,6 @@ class OrderAdmin(admin.ModelAdmin):  # административная пане
         ProductInline,
     ]  # отображение деталей на странице заказов(добавление, удаление, редактирование)
 
-    # list_display = 'delivery_address', 'promocode', 'created_at', 'user'
     list_display = 'delivery_address', 'promocode', 'created_at', 'user_verbose'
     search_fields = ('delivery_address', 'promocode')
 

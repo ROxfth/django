@@ -7,9 +7,6 @@ class Product(models.Model):
         ordering = ['name', 'price']  # список полей, по кот осущ сортировка. 'name' - по возрастанию, '-name' -
         # по убыванию. через связь МкМ сортировка применится ко всем сущностям
 
-        # db_table = 'tech_product'  # применение сортировки к таблице 'tech_product'
-        # verbose_name_plural = 'products'  # применение множественного числа
-
     name = models.CharField(max_length=100)  # CharField - небольшой текст с ограниченным кол-вом символов. 100-символов
     description = models.TextField(null=True, blank=True)  # TextField - большой текст,
     # null=True - может быть пустым, blank=True - может быть пустой строкой
@@ -20,15 +17,6 @@ class Product(models.Model):
     created_at = models.DateTimeField(auto_now_add=True)  # DateTimeField - время, auto_now_add - время сейчас,
     # создастся автоматически
     archived = models.BooleanField(default=False)
-
-    # # используется в административной панели и в коде
-    # @property
-    # def description_short(self) -> str:  # сокращает длину текста в описании продукта
-    #     if not self.description:  # Проверяем, что description не None и не пустая строка
-    #         return ""
-    #     if len(self.description) < 48:
-    #         return self.description
-    #     return self.description[:48] + '...'  # сокращает длину текста до 48 символов + ...
 
     def __str__(self) -> str:
         return f'Product(pk={self.pk}, name={self.name!r})'  # возврат инфо о продукте в репрезентативном виде(!r)
