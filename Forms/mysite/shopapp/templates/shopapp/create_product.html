@@ -8,6 +8,7 @@
     <h1>Create a new product</h1>
     <div>
         <form method="post">
+            <!-- csrf_token - атака с подделкой межсетевых запросов -->
             {% csrf_token %}
 
             {{ form.as_p }}
