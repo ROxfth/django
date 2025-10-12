@@ -2,6 +2,7 @@
 <module type="PYTHON_MODULE" version="4">
   <component name="NewModuleRootManager">
     <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/6,6/mysite" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/LinuxIntro/mysite" isTestSource="false" />
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
     </content>
@@ -14,8 +15,10 @@
       <list>
         <option value="$MODULE_DIR$/LinuxIntro/mysite/shopapp/templates" />
         <option value="$MODULE_DIR$/DatabaseAndModels/mysite/shopapp/templates" />
-        <option value="$MODULE_DIR$/5.6/mysite/shopapp/templates" />
-        <option value="$MODULE_DIR$/5.6/mysite/requestdataapp/templates" />
+        <option value="$MODULE_DIR$/6,6/mysite/requestdataapp/templates" />
+        <option value="$MODULE_DIR$/6,6/mysite/shopapp/templates" />
+        <option value="$MODULE_DIR$/RequestsAndMiddlewares/mysite/shopapp/templates" />
+        <option value="$MODULE_DIR$/RequestsAndMiddlewares/mysite/requestdataapp/templates" />
       </list>
     </option>
   </component>
