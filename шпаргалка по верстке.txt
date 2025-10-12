@@ -1,0 +1,139 @@
+🧱 HTML Шпаргалка
+
+📄 1. Базовая структура документа
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мой сайт</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>Шапка</header>
+  <main>Контент</main>
+  <footer>Подвал</footer>
+</body>
+</html>
+
+🧩 2. Основные теги
+Категория	            Пример	                                                    Назначение
+Заголовки	       <h1>Главный</h1>	                                             6 уровней, SEO-структура
+Абзацы	           <p>Текст</p>	                                                Основной текст
+Ссылки	           <a href="https://example.com" target="_blank">Перейти</a>	 Переходы
+Картинки	       <img src="cat.jpg" alt="Кот">	                            Изображения
+Разделы	           <div>, <span>	                                             Контейнеры
+Списки	           <ul><li></li></ul>, <ol><li></li></ol>	                    Маркированный / нумерованный
+Таблицы	           <table><tr><td></td></tr></table>	                         Табличные данные
+Цитаты	           <blockquote>, <q>	                                        Цитирование
+Форматирование	   <b>, <i>, <u>, <strong>, <em>	                             Визуальное выделение
+
+🧠 3. Семантические теги (HTML5)
+Используй семантику — это помогает SEO и читабельности кода:
+
+<header>Заголовок сайта</header>
+<nav>Меню навигации</nav>
+<main>Основной контент</main>
+<section>Раздел страницы</section>
+<article>Статья или пост</article>
+<aside>Боковая панель</aside>
+<footer>Подвал</footer>
+
+🧰 4. Формы
+<form action="/submit/" method="post">
+  <label for="name">Имя:</label>
+  <input type="text" id="name" name="name" required>
+
+  <label for="email">Почта:</label>
+  <input type="email" id="email" name="email">
+
+  <label for="msg">Сообщение:</label>
+  <textarea id="msg" name="msg" rows="4"></textarea>
+
+  <label>
+    <input type="checkbox" name="agree"> Согласен
+  </label>
+
+  <button type="submit">Отправить</button>
+</form>
+
+🔹 Виды <input>:
+
+text, email, password, number, file, date, radio, checkbox, color, range, hidden, submit.
+
+📦 5. Атрибуты (часто используемые)
+Атрибут	                     Описание	                            Пример
+class	                Группа для CSS	                <div class="box">
+id	                    Уникальный идентификатор	    <p id="intro">
+style	                Встроенный CSS	                <h1 style="color:red">
+src	                    Путь к файлу	                <img src="cat.jpg">
+href	                Ссылка	                        <a href="#">
+alt	                    Текст при ошибке изображения	<img alt="кот">
+title	                Подсказка при наведении	        <abbr title="HyperText Markup Language">HTML</abbr>
+disabled, readonly,
+checked, selected,      Спец.  состояния                <input disabled>
+required
+
+🎨 6. Мультимедиа
+<img src="image.jpg" alt="Описание">
+
+<audio controls>
+  <source src="sound.mp3" type="audio/mpeg">
+  Ваш браузер не поддерживает аудио.
+</audio>
+
+<video controls width="400">
+  <source src="video.mp4" type="video/mp4">
+  Ваш браузер не поддерживает видео.
+</video>
+
+🪄 7. Таблицы
+<table border="1">
+  <thead>
+    <tr>
+      <th>Имя</th>
+      <th>Возраст</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Аня</td>
+      <td>25</td>
+    </tr>
+  </tbody>
+</table>
+
+🧭 8. Навигация и якоря
+<a href="#section2">К разделу 2</a>
+
+<section id="section2">
+  <h2>Раздел 2</h2>
+</section>
+
+⚙️ 9. Мета-теги
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Описание страницы для SEO">
+<meta name="author" content="Имя автора">
+<meta name="robots" content="index, follow">
+
+💬 10. Комментарии и спецсимволы
+<!-- Это комментарий -->
+&copy; → ©
+&nbsp; → неразрывный пробел
+&mdash; → — (длинное тире)
+
+🧠 11. Структурные советы
+✅ Один <h1> на страницу
+✅ Используй <section> и <article> — не только <div>
+✅ Не вкладывай <a> внутрь <button>
+✅ Проверяй код через https://validator.w3.org/
+
+⚡ 12. Полезные сокращения (emmet для VSCode/PyCharm)
+Сокращение	Раскрывается в
+!	Шаблон HTML
+div.container	<div class="container"></div>
+ul>li*3	3 элемента списка
+table>tr*2>td*3	Таблица 2×3
+a[href="https://"]	<a href="https://"></a>
