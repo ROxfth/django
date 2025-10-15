@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Дмитрий Алексеев — Frontend-разработчик</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        * {
+            font-family: 'Roboto', sans-serif;
+        }
+        html, body {
+            margin: 0;
+            padding: 0;
+            background-color: #f6f7f9;
+        }
+        header {
+            height: 100px;
+            padding: 0 40px;
+        }
+        header > div {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header a {
+            color: black;
+            text-decoration: none;
+            margin-right: 30px;
+            font-weight: 500;
+        }
+        header a:hover {
+            text-decoration: underline;
+        }
+        .contact {
+            display: flex;
+            align-items: center;
+        }
+        .contact button {
+            margin-left: 20px;
+        }
+        .fixed-container {
+            max-width: 1000px;
+            height: 100%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        section {
+            padding: 40px;
+        }
+        .first-block {
+            height: 400px;
+        }
+        .first-block > div {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            background-image: url("img/man.png");
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: right center;
+        }
+        .first-block h1 {
+            font-size: 48px;
+            margin: 0 0 20px 0;
+        }
+        .first-block p {
+            font-size: 24px;
+            margin: 0 0 30px 0;
+        }
+        .services {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 30px;
+        }
+        .services > div {
+            width: 200px;
+            text-align: center;
+        }
+        .services img {
+            width: 150px;
+        }
+        .services p {
+            margin-top: 20px;
+            font-size: 16px;
+        }
+        .examples {
+            display: flex;
+            justify-content: space-between;
+        }
+        .examples > div {
+            width: 300px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .examples img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        .examples p {
+            margin: 20px 0 50px;
+            font-size: 18px;
+        }
+        .price-info {
+            background-color: #3d52fe;
+            color: white;
+        }
+        .price-info .fixed-container {
+            width: 50%;
+        }
+        .price-info h2 {
+            margin-bottom: 0;
+            font-size: 32px;
+        }
+        .price-info p {
+            margin-top: 10px;
+            font-size: 12px;
+        }
+        .light-button {
+            border: 1px solid black;
+            background-color: transparent;
+        }
+        .dark-button {
+            background-color: #3d52fe;
+            border: 1px solid #3d52fe;
+            color: white;
+        }
+        button {
+            padding: 10px 30px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        footer {
+            padding: 100px;
+        }
+        footer .fixed-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        footer .menu {
+            display: flex;
+            flex-direction: column;
+        }
+        footer .menu a:not(:last-child) {
+            margin-bottom: 20px;
+        }
+        footer .contacts {
+            display: flex;
+            flex-direction: column;
+        }
+        footer .contacts span:not(:last-child) {
+            margin-bottom: 20px;
+        }
+        footer .right {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+        }
+        footer .social {
+            display: flex;
+            margin-top: 20px;
+        }
+        footer .social a {
+            font-size: 20px;
+            margin-left: 20px;
+            color: black;
+            text-decoration: none;
+        }
+        a {
+            color: black;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .popup-container {
+            background-color: #000000bd;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: none;
+            justify-content: center;
+            align-items: center;
+        }
+        .popup {
+            background-color: white;
+            width: 300px;
+            padding: 30px;
+            border-radius: 5px;
+        }
+        .popup input {
+            display: block;
+            width: 100%;
+            margin-bottom: 20px;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+        .popup button {
+            width: 100%;
+        }
+        h1, h2 {
+            font-size: 36px;
+        }
+    </style>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            var container = document.querySelector('.popup-container');
+            var popupButtons = document.querySelectorAll('.open-popup');
+            for (let i = 0; i < popupButtons.length; i++) {
+                popupButtons[i].addEventListener('click', function () {
+                    container.style.display = 'flex';
+                });
+            }
+            container.addEventListener('click', function(event){
+                if(event.target === container) {
+                    container.style.display = 'none';
+                }
+            });
+            var sendButton = document.querySelector('.popup button');
+            sendButton.addEventListener('click', function() {
+                container.style.display = 'none';
+            });
+        });
+    </script>
+</head>
+<body>
+    <div class="popup-container">
+        <form class="popup">
+            <input type="text" placeholder="Имя">
+            <input type="email" placeholder="Email">
+            <button class="dark-button">Отправить</button>
+        </form>
+    </div>
+    <header>
+        <div class="fixed-container">
+            <div>
+                <a href="#">Услуги</a>
+                <a href="#">Портфолио</a>
+                <a href="#">Стоимость</a>
+            </div>
+            <div class="contact">
+                <span>+7 (499) 995-55-77</span>
+                <button class="light-button open-popup">Заказать звонок</button>
+            </div>
+        </div>
+    </header>
+    <section class="first-block">
+        <div class="fixed-container">
+            <h1>Дмитрий Алексеев</h1>
+            <p>Frontend-разработчик и веб-верстальщик</p>
+            <button class="dark-button open-popup">Узнать больше</button>
+        </div>
+    </section>
+    <section>
+        <div class="fixed-container">
+            <h2>Что я делаю</h2>
+            <div class="services">
+                <div>
+                    <img src="img/1.png" alt="">
+                    <p>Верстка лэндинг-страниц и сайтов любой сложности</p>
+                </div>
+                <div>
+                    <img src="img/2.png" alt="">
+                    <p>Адаптивная верстка под все браузеры и устройства</p>
+                </div>
+                <div>
+                    <img src="img/3.png" alt="">
+                    <p>Frontend-разработка и программирование</p>
+                </div>
+                <div>
+                    <img src="img/4.png" alt="">
+                    <p>Исправление и доработка существующей верстки</p>
+                </div>
+            </div>
+            <button class="light-button open-popup">Узнать стоимость</button>
+        </div>
+    </section>
+    <section>
+        <div class="fixed-container">
+            <h2>Примеры работ</h2>
+            <div class="examples">
+                <div>
+                    <img src="img/example1.png" alt="">
+                    <p>Сайт психолога Веры Антоновой</p>
+                    <button class="light-button open-popup">Заказать проект</button>
+                </div>
+                <div>
+                    <img src="img/example2.png" alt="">
+                    <p>Сайт магазина детской одежды</p>
+                </div>
+                <div>
+                    <img src="img/example3.png" alt="">
+                    <p>Сайт магазина «Рыболов»</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="price-info">
+        <div class="fixed-container">
+            <h2>Адаптивная верстка под все устройства и браузеры от 1000 р. всего за 4 часа.*</h2>
+            <p>* Срок и стоимость могут отличаться от заявленных и рассчитываются индивидуально, в зависимости от сложности задачи.</p>
+        </div>
+    </section>
+    <footer>
+        <div class="fixed-container">
+            <div class="menu">
+                <a href="#">Услуги</a>
+                <a href="#">Портфолио</a>
+                <a href="#">Стоимость</a>
+            </div>
+            <div class="contacts">
+                <span>dmitry@alekseev.com</span>
+                <span>+7 (499) 995-55-77</span>
+            </div>
+            <div class="right">
+                <button class="light-button open-popup">Заказать звонок</button>
+                <div class="social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-telegram-plane"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
