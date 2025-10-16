@@ -5,97 +5,37 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7011ee7c-5813-46fe-b648-f064941259bc" name="Changes" comment="homework is done">
-      <change afterPath="$PROJECT_DIR$/Forms/mysite/requestdataapp/forms.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Forms/mysite/screenshots/+order.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Forms/mysite/screenshots/order.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/forms.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/templates/shopapp/create_order.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Forms/not-a-virus.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/python_django.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/python_django.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/final-layout.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/img/1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/img/2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/img/3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/img/4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/img/example1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/img/example2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/img/example3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/img/fb.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/img/inst.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/img/man.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/img/telegram.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/img/vk.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/img/you.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/materials/Images-colors-backgrounds-borders.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/materials/bootstrap.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/materials/connect_js.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/materials/dimensions-and-indents-2.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/materials/dimensions-and-indents.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/materials/flexbox.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/materials/form-elements.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/materials/html-elem.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/materials/img/1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/materials/img/2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/materials/img/3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/materials/img/4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/materials/img/man.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/materials/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/materials/styles_bootstrap.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML_CSS/materials/table-layout.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/db.sqlite3" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/manage.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/mysite/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/management/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/mysite/asgi.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/mysite/settings.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/mysite/wsgi.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/requestdataapp/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/management/commands/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/requestdataapp/admin.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/requestdataapp/apps.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/requestdataapp/forms.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/requestdataapp/middlewares.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/requestdataapp/middlewares.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/requestdataapp/migrations/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/Основные теги HTML.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/requestdataapp/models.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/requestdataapp/templates/requestdataapp/base.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/requestdataapp/templates/requestdataapp/file-upload.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/requestdataapp/templates/requestdataapp/request-query-params.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/requestdataapp/templates/requestdataapp/user-bio-form.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/requestdataapp/tests.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/requestdataapp/urls.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/requestdataapp/views.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp.product-export.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/шпаргалка по верстке.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/admin.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/admin_mixins.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/apps.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/forms.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/management/__init__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/management/commands/__init__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/management/commands/create_order.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/management/commands/create_products.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/management/commands/update_order.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/migrations/0001_initial.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/migrations/0002_product_created_at_product_discount_product_price.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/migrations/0003_product_archived.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/migrations/0004_order.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/migrations/0005_order_user.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/migrations/0006_order_products.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/migrations/0007_alter_product_options.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/migrations/0007_alter_product_options.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/migrations/__init__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/models.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/templates/shopapp/base.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/templates/shopapp/create_product.html" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/templates/shopapp/create_product.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/templates/shopapp/groups-list.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/templates/shopapp/orders-list.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/templates/shopapp/products-list.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/templates/shopapp/shop-index.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/tests.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/urls.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/views.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/shopapp/шпаргалка для Django-шаблонов.txt" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/шпаргалка для Django-шаблонов.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/6,6/mysite/textfile.txt" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/textfile.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/manage.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/manage.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/mysite/asgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/mysite/asgi.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/mysite/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/mysite/settings.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/mysite/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/mysite/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/mysite/wsgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/mysite/wsgi.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/requestdataapp/apps.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/requestdataapp/apps.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/requestdataapp/templates/requestdataapp/base.html" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/requestdataapp/templates/requestdataapp/base.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/requestdataapp/templates/requestdataapp/file-upload.html" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/requestdataapp/templates/requestdataapp/file-upload.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/requestdataapp/templates/requestdataapp/request-query-params.html" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/requestdataapp/templates/requestdataapp/request-query-params.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/requestdataapp/templates/requestdataapp/user-bio-form.html" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/requestdataapp/templates/requestdataapp/user-bio-form.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/requestdataapp/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/requestdataapp/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/requestdataapp/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/requestdataapp/views.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/shopapp/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/admin.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/shopapp/admin_mixins.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/admin_mixins.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/shopapp/management/commands/create_order.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/management/commands/create_order.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/shopapp/management/commands/create_products.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/management/commands/create_products.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/shopapp/management/commands/update_order.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/management/commands/update_order.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/shopapp/migrations/0001_initial.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/migrations/0001_initial.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/shopapp/migrations/0002_product_created_at_product_discount_product_price.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/migrations/0002_product_created_at_product_discount_product_price.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/shopapp/migrations/0003_product_archived.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/migrations/0003_product_archived.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/shopapp/migrations/0004_order.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/migrations/0004_order.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/shopapp/migrations/0005_order_user.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/migrations/0005_order_user.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/shopapp/migrations/0006_order_products.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/migrations/0006_order_products.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/shopapp/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/models.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/shopapp/templates/shopapp/base.html" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/templates/shopapp/base.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/shopapp/templates/shopapp/groups-list.html" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/templates/shopapp/groups-list.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/shopapp/templates/shopapp/orders-list.html" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/templates/shopapp/orders-list.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/shopapp/templates/shopapp/products-list.html" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/templates/shopapp/products-list.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/shopapp/templates/shopapp/shop-index.html" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/templates/shopapp/shop-index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/shopapp/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Forms/mysite/shopapp/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/Forms/mysite/shopapp/views.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LinuxIntro/mysite/shopapp/шпаргалка для Django-шаблонов.txt" beforeDir="false" afterPath="$PROJECT_DIR$/шпаргалка для Django-шаблонов.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -106,6 +46,7 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Python Script" />
+        <option value="JavaScript File" />
         <option value="HTML File" />
       </list>
     </option>
@@ -135,7 +76,7 @@
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "master",
-    "last_opened_file_path": "/home/mrm/develop/python_django/Forms",
+    "last_opened_file_path": "/home/mrm/develop/python_django/HTML_CSS",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -147,18 +88,18 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/HTML_CSS" />
+      <recent name="$PROJECT_DIR$/Forms" />
       <recent name="$PROJECT_DIR$/6,6/mysite" />
       <recent name="$PROJECT_DIR$/6,6" />
       <recent name="$PROJECT_DIR$/DjangoAdmin/mysite" />
-      <recent name="$PROJECT_DIR$/5.6/mysite/requestdataapp" />
-      <recent name="$PROJECT_DIR$/5.6" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/HTML_CSS/materials" />
+      <recent name="$PROJECT_DIR$/HTML_CSS" />
       <recent name="$PROJECT_DIR$/Forms" />
       <recent name="$PROJECT_DIR$" />
       <recent name="$PROJECT_DIR$/6,6" />
-      <recent name="$PROJECT_DIR$/RequestsAndMiddlewares" />
-      <recent name="$PROJECT_DIR$/DjangoAdmin/mysite" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -187,7 +128,10 @@
       <workItem from="1759909378412" duration="13123000" />
       <workItem from="1759998007095" duration="16868000" />
       <workItem from="1760082933203" duration="2555000" />
-      <workItem from="1760253142570" duration="1006000" />
+      <workItem from="1760253142570" duration="1366000" />
+      <workItem from="1760339659761" duration="16637000" />
+      <workItem from="1760429184137" duration="5438000" />
+      <workItem from="1760513700208" duration="13202000" />
     </task>
     <task id="LOCAL-00001" summary="add file hello_world">
       <option name="closed" value="true" />
@@ -309,7 +253,15 @@
       <option name="project" value="LOCAL" />
       <updated>1759998422641</updated>
     </task>
-    <option name="localTasksCounter" value="16" />
+    <task id="LOCAL-00016" summary="homework is done">
+      <option name="closed" value="true" />
+      <created>1760254271427</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1760254271428</updated>
+    </task>
+    <option name="localTasksCounter" value="17" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
