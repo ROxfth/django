@@ -1,12 +1,32 @@
 from django.urls import path
+from .views import (
+    ShopIndexView,
+    GroupsListView,
+    ProductsDetailsView,
+    ProductsListView,
+    OrdersListView,
+    OrdersDetailView,
+    ProductsCreateView,
+    ProductUpdateView,
+    ProductDeleteView,
+    OrderCreateView,
+    OrderUpdateView,
+    OrderDeleteView,
+)
 
-from .views import shop_index, groups_list, products_list, orders_list
+app_name: str = 'shopapp'
 
-app_name = "shopapp"
-
-urlpatterns = [
-    path("", shop_index, name="index"),
-    path("groups/", groups_list, name="groups_list"),
-    path("products/", products_list, name="products_list"),
-    path("orders/", orders_list, name="orders_list"),
+urlpatterns: list = [
+    path('', ShopIndexView.as_view(), name='index'),  # .as_view - превращает класс в view-функцию
+    path('groups/', GroupsListView.as_view(), name='groups_list'),
+    path('products/', ProductsListView.as_view(), name='product_list'),
+    path('products/create/', ProductsCreateView.as_view(), name='product_create'),
+    path('products/<int:pk>/', ProductsDetailsView.as_view(), name='product_details'),
+    path('products/<int:pk>/update/', ProductUpdateView.as_view(), name='product_update'),
+    path('products/<int:pk>/archived/', ProductDeleteView.as_view(), name='product_delete'),
+    path('orders/', OrdersListView.as_view(), name='order_list'),
+    path('orders/create/', OrderCreateView.as_view(), name='create_order'),
+    path('orders/<int:pk>/', OrdersDetailView.as_view(), name='order_details'),
+    path('orders/<int:pk>/update/', OrderUpdateView.as_view(), name='order_update'),
+    path('orders/<int:pk>/delete/', OrderDeleteView.as_view(), name='order_delete'),
 ]
