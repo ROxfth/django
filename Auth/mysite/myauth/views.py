@@ -1,8 +1,8 @@
+from django.contrib.auth.views import LogoutView
 from django.http import HttpRequest, HttpResponse
 from django.shortcuts import render, redirect
 from django.contrib.auth import authenticate, login, logout
-from django.urls import reverse
-from django.views import View
+from django.urls import reverse, reverse_lazy
 
 
 def login_view(request: HttpRequest) -> HttpResponse:
@@ -30,11 +30,9 @@ def logout_view(request: HttpRequest) -> HttpResponse:
     return redirect(reverse('myauth:login'))
 
 
-class MyLogoutView(View):
-    """Разлогинивание пользователя через GET запрос"""
-    def get(self, request):
-        logout(request)
-        return redirect('myauth:login')
+class MyLogoutView(LogoutView):
+    """Разлогинивание пользователя"""
+    next_page = reverse_lazy('myauth:login')
 
 
 def set_cookie_view(request: HttpRequest) -> HttpResponse:

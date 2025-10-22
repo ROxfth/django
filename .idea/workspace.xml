@@ -5,73 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7011ee7c-5813-46fe-b648-f064941259bc" name="Changes" comment="homework is done">
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/manage.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/myauth/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/myauth/admin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/myauth/apps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/myauth/models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/myauth/templates/myauth/base.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/myauth/templates/myauth/login.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/myauth/tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/myauth/urls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/myauth/views.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/mysite/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/mysite/asgi.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/mysite/settings.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/mysite/urls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/mysite/wsgi.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/requestdataapp/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/requestdataapp/admin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/requestdataapp/apps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/requestdataapp/forms.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/requestdataapp/middlewares.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/requestdataapp/migrations/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/requestdataapp/models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/requestdataapp/templates/requestdataapp/base.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/requestdataapp/templates/requestdataapp/file-upload.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/requestdataapp/templates/requestdataapp/request-query-params.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/requestdataapp/templates/requestdataapp/user-bio-form.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/requestdataapp/tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/requestdataapp/urls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/requestdataapp/views.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/admin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/admin_mixins.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/apps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/forms.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/management/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/management/commands/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/management/commands/create_order.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/management/commands/create_products.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/management/commands/update_order.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/migrations/0001_initial.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/migrations/0002_product_created_at_product_discount_product_price.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/migrations/0003_product_archived.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/migrations/0004_order.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/migrations/0005_order_user.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/migrations/0006_order_products.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/migrations/0007_alter_product_options.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/migrations/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/templates/shopapp/base.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/templates/shopapp/create_order.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/templates/shopapp/group-list.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/templates/shopapp/order_confirm_delete.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/templates/shopapp/order_detail.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/templates/shopapp/order_list.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/templates/shopapp/order_update_form.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/templates/shopapp/product_confirm_delete.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/templates/shopapp/product_details.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/templates/shopapp/product_form.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/templates/shopapp/product_list.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/templates/shopapp/product_update_form.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/templates/shopapp/shop-index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/urls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/views.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/mysite/shopapp/шпаргалка для Django-шаблонов.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/python_django.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/python_django.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Auth/mysite/myauth/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/Auth/mysite/myauth/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Auth/mysite/myauth/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/Auth/mysite/myauth/views.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -106,29 +44,29 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "DefaultHtmlFileTemplate": "HTML File",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master",
-    "last_opened_file_path": "/home/mrm/develop/python_django/Auth/mysite/myauth/templates/myauth",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "com.jetbrains.python.templateLanguages.PyTemplateLanguageModulesConfigurable",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/mrm/develop/python_django/10&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.templateLanguages.PyTemplateLanguageModulesConfigurable&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/10" />
       <recent name="$PROJECT_DIR$/Auth/mysite/myauth/templates/myauth" />
       <recent name="$PROJECT_DIR$/Auth" />
       <recent name="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp" />
       <recent name="$PROJECT_DIR$/CBV" />
-      <recent name="$PROJECT_DIR$/8,8" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/HTML_CSS/materials" />
@@ -171,7 +109,12 @@
       <workItem from="1760601105353" duration="5042000" />
       <workItem from="1760606520539" duration="13069000" />
       <workItem from="1760686291542" duration="6613000" />
-      <workItem from="1760944666833" duration="12847000" />
+      <workItem from="1760944666833" duration="13177000" />
+      <workItem from="1761034550480" duration="3007000" />
+      <workItem from="1761048892693" duration="308000" />
+      <workItem from="1761049211152" duration="214000" />
+      <workItem from="1761049532842" duration="9237000" />
+      <workItem from="1761117636003" duration="622000" />
     </task>
     <task id="LOCAL-00001" summary="add file hello_world">
       <option name="closed" value="true" />
@@ -317,7 +260,15 @@
       <option name="project" value="LOCAL" />
       <updated>1760693368382</updated>
     </task>
-    <option name="localTasksCounter" value="19" />
+    <task id="LOCAL-00019" summary="homework is done">
+      <option name="closed" value="true" />
+      <created>1760976074983</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1760976074983</updated>
+    </task>
+    <option name="localTasksCounter" value="20" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
