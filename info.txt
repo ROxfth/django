@@ -8,6 +8,13 @@ python manage.py migrate - джанго выполняет миграции дл
 python manage.py migrate shopapp - джанго выполняет миграции для shopapp приложения
 python manage.py migrate shopapp 0002 - откат миграции на нужную(0002)
 
+python manage.py dumpdata shopapp - выгрузка данных из БД
+python manage.py dumpdata shopapp > имя_файла.json - выгрузка данных из БД и запись в файл имя_файла.json
+python manage.py loaddata shopapp > имя_файла.json - загрузка данных в БД из файла имя_файла.json
+python manage.py dumpdata shopapp.Product > shopapp/fixtures/products-fixture.json - создание фикстуры в папке
+
+python manage.py test shopapp.tests.AddTwoNumTestCase - запуск теста AddTwoNumTestCase
+
 python manage.py create_order - создание таблицы в бд
 python manage.py update_order - добавление инфо к уже существ табл из файла update_order
 

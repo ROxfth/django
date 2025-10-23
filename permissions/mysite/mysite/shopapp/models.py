@@ -1,0 +1,44 @@
+from django.contrib.auth.models import User
+from django.db import models
+
+
+class Product(models.Model):
+    """Модель продукта магазина."""
+    class Meta:
+        """Метаданные модели Product."""
+        ordering = ['name', 'price']
+
+    name = models.CharField(max_length=100)
+    description = models.TextField(null=True, blank=True)
+    price = models.DecimalField(default=0, max_digits=8, decimal_places=2)
+    discount = models.SmallIntegerField(default=0)
+    created_at = models.DateTimeField(auto_now_add=True)
+    archived = models.BooleanField(default=False)
+    created_by = models.ForeignKey(User, on_delete=models.PROTECT, related_name='products')
+
+    def __str__(self) -> str:
+        """
+        Возврат строковых данных продукта.
+
+        Returns:
+            str: Строка с идентификатором и названием продукта.
+        """
+        return f'Product(pk={self.pk}, name={self.name!r})'
+
+
+class Order(models.Model):
+    """Модель заказа в магазине."""
+    delivery_address = models.TextField(null=True, blank=True)
+    promocode = models.CharField(max_length=20, null=True, blank=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+    user = models.ForeignKey(User, on_delete=models.PROTECT)
+    products = models.ManyToManyField(Product, related_name='orders')
+
+    def __str__(self) -> str:
+        """
+        Возврат строковых данных заказа.
+
+        Returns:
+            str: Строка с идентификатором и пользователем.
+        """
+        return f'Order(pk={self.pk}, user={self.user!r})'
