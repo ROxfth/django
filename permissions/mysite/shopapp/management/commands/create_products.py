@@ -1,23 +1,19 @@
 from django.core.management import BaseCommand
-
 from shopapp.models import Product
 
 
 class Command(BaseCommand):
-    """
-    Creates products
-    """
-
+    """Command создает новые продукты (Product)."""
     def handle(self, *args, **options):
-        self.stdout.write("Create products")
+        self.stdout.write("Создание продуктов")
 
         products_names = [
-            "Laptop",
-            "Desktop",
-            "Smartphone",
+            "laptop",
+            "desktop",
+            "smartphone",
         ]
-        for products_name in products_names:
-            product, created = Product.objects.get_or_create(name=products_name)
-            self.stdout.write(f"Created product {product.name}")
+        for product_name in products_names:
+            product, created = Product.objects.get_or_create(name=product_name)
+            self.stdout.write(f"Создание продукта {product.name}")
 
-        self.stdout.write(self.style.SUCCESS("Products created"))
+        self.stdout.write(self.style.SUCCESS("Продукты созданы"))
