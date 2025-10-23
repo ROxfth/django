@@ -5,65 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7011ee7c-5813-46fe-b648-f064941259bc" name="Changes" comment="homework is done">
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/db.sqlite3" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/requestdataapp/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/requestdataapp/admin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/requestdataapp/apps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/requestdataapp/forms.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/requestdataapp/middlewares.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/requestdataapp/migrations/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/requestdataapp/models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/requestdataapp/templates/requestdataapp/base.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/requestdataapp/templates/requestdataapp/file-upload.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/requestdataapp/templates/requestdataapp/request-query-params.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/requestdataapp/templates/requestdataapp/user-bio-form.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/requestdataapp/tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/requestdataapp/urls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/requestdataapp/views.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/forms.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/management/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/management/commands/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/migrations/0007_alter_product_options.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp/create_order.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp/group-list.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp/order_confirm_delete.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp/order_detail.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp/order_list.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp/order_update_form.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp/product_confirm_delete.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp/product_details.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp/product_form.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp/product_list.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp/product_update_form.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/шпаргалка для Django-шаблонов.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/python_django.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/python_django.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/manage.py" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/manage.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/mysite/asgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/mysite/asgi.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/mysite/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/mysite/settings.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/mysite/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/mysite/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/mysite/wsgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/mysite/wsgi.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/shopapp/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/admin.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/shopapp/admin_mixins.py" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/admin_mixins.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/shopapp/management/commands/create_order.py" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/management/commands/create_order.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/shopapp/management/commands/create_products.py" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/management/commands/create_products.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/shopapp/management/commands/update_order.py" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/management/commands/update_order.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/shopapp/migrations/0001_initial.py" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/migrations/0001_initial.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/shopapp/migrations/0002_product_created_at_product_discount_product_price.py" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/migrations/0002_product_created_at_product_discount_product_price.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/shopapp/migrations/0003_product_archived.py" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/migrations/0003_product_archived.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/shopapp/migrations/0004_order.py" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/migrations/0004_order.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/shopapp/migrations/0005_order_user.py" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/migrations/0005_order_user.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/shopapp/migrations/0006_order_products.py" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/migrations/0006_order_products.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/shopapp/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/models.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp/base.html" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp/base.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp/groups-list.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp/orders-list.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp/products-list.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp/shop-index.html" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp/shop-index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/shopapp/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CBV/mysite/shopapp/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/CBV/mysite/shopapp/views.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Auth/mysite/myauth/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/Auth/mysite/myauth/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Auth/mysite/myauth/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/Auth/mysite/myauth/views.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -73,9 +19,9 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Python Script" />
         <option value="JavaScript File" />
         <option value="HTML File" />
+        <option value="Python Script" />
       </list>
     </option>
   </component>
@@ -104,7 +50,7 @@
     &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/mrm/develop/python_django/CBV/mysite/shopapp/templates/shopapp&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/mrm/develop/python_django/10&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -116,11 +62,11 @@
 }</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/10" />
+      <recent name="$PROJECT_DIR$/Auth/mysite/myauth/templates/myauth" />
+      <recent name="$PROJECT_DIR$/Auth" />
       <recent name="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp" />
       <recent name="$PROJECT_DIR$/CBV" />
-      <recent name="$PROJECT_DIR$/8,8" />
-      <recent name="$PROJECT_DIR$/HTML_CSS" />
-      <recent name="$PROJECT_DIR$/Forms" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/HTML_CSS/materials" />
@@ -162,7 +108,13 @@
       <workItem from="1760513700208" duration="15831000" />
       <workItem from="1760601105353" duration="5042000" />
       <workItem from="1760606520539" duration="13069000" />
-      <workItem from="1760686291542" duration="5612000" />
+      <workItem from="1760686291542" duration="6613000" />
+      <workItem from="1760944666833" duration="13177000" />
+      <workItem from="1761034550480" duration="3007000" />
+      <workItem from="1761048892693" duration="308000" />
+      <workItem from="1761049211152" duration="214000" />
+      <workItem from="1761049532842" duration="9237000" />
+      <workItem from="1761117636003" duration="622000" />
     </task>
     <task id="LOCAL-00001" summary="add file hello_world">
       <option name="closed" value="true" />
@@ -300,7 +252,23 @@
       <option name="project" value="LOCAL" />
       <updated>1760538645214</updated>
     </task>
-    <option name="localTasksCounter" value="18" />
+    <task id="LOCAL-00018" summary="homework is done">
+      <option name="closed" value="true" />
+      <created>1760693368381</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1760693368382</updated>
+    </task>
+    <task id="LOCAL-00019" summary="homework is done">
+      <option name="closed" value="true" />
+      <created>1760976074983</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1760976074983</updated>
+    </task>
+    <option name="localTasksCounter" value="20" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
