@@ -20,6 +20,7 @@
         <option value="$MODULE_DIR$/RequestsAndMiddlewares/mysite/requestdataapp/templates" />
         <option value="$MODULE_DIR$/CBV/mysite/shopapp/templates" />
         <option value="$MODULE_DIR$/CBV/mysite/requestdataapp/templates" />
+        <option value="$MODULE_DIR$/Auth/mysite/myauth/templates" />
       </list>
     </option>
   </component>
