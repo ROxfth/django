@@ -5,67 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7011ee7c-5813-46fe-b648-f064941259bc" name="Changes" comment="homework is done">
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/myauth/management/commands/bind_user.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/myauth/migrations/0001_initial.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/myauth/templates/myauth/login.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/myauth/templates/myauth/register.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/requestdataapp/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/requestdataapp/admin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/requestdataapp/apps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/requestdataapp/forms.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/requestdataapp/middlewares.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/requestdataapp/migrations/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/requestdataapp/models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/requestdataapp/templates/requestdataapp/base.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/requestdataapp/templates/requestdataapp/file-upload.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/requestdataapp/templates/requestdataapp/request-query-params.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/requestdataapp/templates/requestdataapp/user-bio-form.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/requestdataapp/tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/requestdataapp/urls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/requestdataapp/views.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/forms.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/management/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/management/commands/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/migrations/0008_product_created_by.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/templates/shopapp/create_order.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/templates/shopapp/group-list.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/templates/shopapp/order_confirm_delete.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/templates/shopapp/order_update_form.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/templates/shopapp/product_details.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/templates/shopapp/product_list.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/шпаргалка для Django-шаблонов.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/manage.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/manage.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/myauth/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/myauth/models.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/myauth/templates/myauth/about-me.html" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/myauth/templates/myauth/about-me.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/myauth/templates/myauth/base.html" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/myauth/templates/myauth/base.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/myauth/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/myauth/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/myauth/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/myauth/views.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/mysite/asgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/mysite/asgi.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/mysite/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/mysite/settings.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/mysite/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/mysite/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/mysite/wsgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/mysite/wsgi.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/admin.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/admin_mixins.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/admin_mixins.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/management/commands/create_order.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/management/commands/create_order.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/management/commands/create_products.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/management/commands/create_products.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/management/commands/update_order.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/management/commands/update_order.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/migrations/0001_initial.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/migrations/0001_initial.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/migrations/0002_product_created_at_product_discount_product_price.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/migrations/0002_product_created_at_product_discount_product_price.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/migrations/0003_product_archived.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/migrations/0003_product_archived.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/migrations/0004_order.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/migrations/0004_order.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/migrations/0005_order_user.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/migrations/0005_order_user.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/migrations/0006_order_products.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/migrations/0006_order_products.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/migrations/0007_alter_product_options.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/migrations/0007_alter_product_options.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/models.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/templates/shopapp/base.html" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/templates/shopapp/base.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/templates/shopapp/order_detail.html" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/templates/shopapp/order_detail.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/templates/shopapp/order_list.html" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/templates/shopapp/order_list.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/templates/shopapp/product_confirm_delete.html" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/templates/shopapp/product_confirm_delete.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/templates/shopapp/product_form.html" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/templates/shopapp/product_form.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/templates/shopapp/product_update_form.html" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/templates/shopapp/product_update_form.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/templates/shopapp/shop-index.html" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/templates/shopapp/shop-index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/shopapp/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/shopapp/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/permissions/mysite/mysite/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/permissions/mysite/mysite/asgi.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/permissions/mysite/mysite/settings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/permissions/mysite/mysite/wsgi.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/permissions/mysite/mysite/mysite/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/mysite/urls.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -121,11 +65,11 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/permissions" />
+      <recent name="$PROJECT_DIR$/permissions/mysite" />
       <recent name="$PROJECT_DIR$/11" />
       <recent name="$PROJECT_DIR$/10" />
       <recent name="$PROJECT_DIR$/Auth/mysite/myauth/templates/myauth" />
-      <recent name="$PROJECT_DIR$/Auth" />
-      <recent name="$PROJECT_DIR$/CBV/mysite/shopapp/templates/shopapp" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/HTML_CSS/materials" />
@@ -231,7 +175,7 @@
       <workItem from="1761049211152" duration="214000" />
       <workItem from="1761049532842" duration="9237000" />
       <workItem from="1761117636003" duration="16256000" />
-      <workItem from="1761219273042" duration="381000" />
+      <workItem from="1761219273042" duration="806000" />
     </task>
     <task id="LOCAL-00001" summary="add file hello_world">
       <option name="closed" value="true" />
@@ -401,7 +345,15 @@
       <option name="project" value="LOCAL" />
       <updated>1761219531550</updated>
     </task>
-    <option name="localTasksCounter" value="22" />
+    <task id="LOCAL-00022" summary="homework is done">
+      <option name="closed" value="true" />
+      <created>1761219676204</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1761219676204</updated>
+    </task>
+    <option name="localTasksCounter" value="23" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
