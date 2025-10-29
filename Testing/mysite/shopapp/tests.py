@@ -11,7 +11,7 @@ from shopapp.utils import add_two_num
 
 
 class AddTwoNumTestCase(TestCase):
-    """Тест для функции `add_two_num`."""
+    """Тест для функции add_two_num."""
     def test_add_two_num(self):
         """Проверяет, что функция корректно складывает два числа."""
         result = add_two_num(2, 3)
@@ -68,7 +68,7 @@ class ProductDetailViewTestCase(TestCase):
     @classmethod
     def setUpClass(cls):  # выполняется перед каждым тестом
         """Создаёт тестового пользователя и продукт."""
-        cls.user = User.objects.create_user(username='tester', password='12345')  # создаём тестового пользователя
+        cls.user = User.objects.create_user(username='tester', password='12345', is_staff=True)  # создаём тестового пользователя
         cls.product = Product.objects.create(
             name='Best product',
             created_by=cls.user
@@ -202,9 +202,9 @@ class OrderDetailViewTestCase(TestCase):
         cls.user = User.objects.create_user(
             username='testuser',
             password='Test123456',
-            is_staff=True
+            is_staff=True,
         )
-        permission = Permission.objects.get(codename='view_order')
+        permission = Permission.objects.get(codename='view_order', content_type__app_label='shopapp')
         cls.user.user_permissions.add(permission)
 
     @classmethod
@@ -241,6 +241,7 @@ class OrderDetailViewTestCase(TestCase):
         self.assertContains(response, self.order.delivery_address)
         self.assertContains(response, self.order.promocode)
         self.assertEqual(response.context['object'].pk, self.order.pk)
+        self.assertTemplateUsed(response, 'shopapp/order_detail.html')
 
 
 class OrdersExportTestCase(TestCase):
