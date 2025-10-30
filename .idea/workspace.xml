@@ -5,11 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7011ee7c-5813-46fe-b648-f064941259bc" name="Changes" comment="homework is done">
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/mysite/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/mysite/asgi.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/mysite/settings.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/permissions/mysite/mysite/wsgi.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/permissions/mysite/mysite/mysite/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/permissions/mysite/mysite/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Testing/mysite/shopapp/tests.py" beforeDir="false" afterPath="$PROJECT_DIR$/Testing/mysite/shopapp/tests.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/info.txt" beforeDir="false" afterPath="$PROJECT_DIR$/info.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,8 +20,8 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="JavaScript File" />
-        <option value="HTML File" />
         <option value="Python Script" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -44,32 +44,32 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "DefaultHtmlFileTemplate": "HTML File",
-    "Python tests.Python tests for tests.AddTwoNumTestCase.executor": "Coverage",
-    "Python tests.Python tests for tests.ProductCreateViewTestCase.executor": "Coverage",
-    "Python tests.Python tests for tests.ProductCreateViewTestCase.test_create_product.executor": "Coverage",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master",
-    "last_opened_file_path": "/home/mrm/develop/python_django/permissions",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.keymap",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;Python tests.Python tests for tests.AddTwoNumTestCase.executor&quot;: &quot;Coverage&quot;,
+    &quot;Python tests.Python tests for tests.ProductCreateViewTestCase.executor&quot;: &quot;Coverage&quot;,
+    &quot;Python tests.Python tests for tests.ProductCreateViewTestCase.test_create_product.executor&quot;: &quot;Coverage&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/mrm/develop/python_django/13&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/13" />
+      <recent name="$PROJECT_DIR$/12" />
+      <recent name="$PROJECT_DIR$/Testing" />
       <recent name="$PROJECT_DIR$/permissions" />
       <recent name="$PROJECT_DIR$/permissions/mysite" />
-      <recent name="$PROJECT_DIR$/11" />
-      <recent name="$PROJECT_DIR$/10" />
-      <recent name="$PROJECT_DIR$/Auth/mysite/myauth/templates/myauth" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/HTML_CSS/materials" />
@@ -175,7 +175,11 @@
       <workItem from="1761049211152" duration="214000" />
       <workItem from="1761049532842" duration="9237000" />
       <workItem from="1761117636003" duration="16256000" />
-      <workItem from="1761219273042" duration="806000" />
+      <workItem from="1761219273042" duration="12370000" />
+      <workItem from="1761290498193" duration="6494000" />
+      <workItem from="1761551985309" duration="22745000" />
+      <workItem from="1761635636585" duration="21708000" />
+      <workItem from="1761725215478" duration="1682000" />
     </task>
     <task id="LOCAL-00001" summary="add file hello_world">
       <option name="closed" value="true" />
@@ -353,7 +357,23 @@
       <option name="project" value="LOCAL" />
       <updated>1761219676204</updated>
     </task>
-    <option name="localTasksCounter" value="23" />
+    <task id="LOCAL-00023" summary="homework is done">
+      <option name="closed" value="true" />
+      <created>1761220156097</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1761220156097</updated>
+    </task>
+    <task id="LOCAL-00024" summary="homework is done">
+      <option name="closed" value="true" />
+      <created>1761552997587</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1761552997587</updated>
+    </task>
+    <option name="localTasksCounter" value="25" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
