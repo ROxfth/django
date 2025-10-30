@@ -15,6 +15,9 @@ python manage.py dumpdata shopapp.Product > shopapp/fixtures/products-fixture.js
 
 python manage.py test shopapp.tests.AddTwoNumTestCase - запуск теста AddTwoNumTestCase
 
+python manage.py makemessages -l ru - создание папки с локализ-ей на русский язык
+python manage.py compilemessages - компиляция смс для перевода, при изменении файл.ро
+
 python manage.py create_order - создание таблицы в бд
 python manage.py update_order - добавление инфо к уже существ табл из файла update_order
 

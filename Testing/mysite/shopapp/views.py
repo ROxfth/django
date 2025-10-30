@@ -1,83 +1,234 @@
 from timeit import default_timer
 
-from django.http import HttpResponse, HttpRequest, HttpResponseRedirect
-from django.shortcuts import render, reverse
+from django.contrib.auth.decorators import user_passes_test
+from django.contrib.auth.models import Group
+from django.http import HttpRequest, HttpResponse, HttpResponseRedirect, JsonResponse
+from django.shortcuts import render, redirect, reverse
 from django.urls import reverse_lazy
 from django.views import View
 from django.views.generic import ListView, DetailView, CreateView, UpdateView, DeleteView
-from django.contrib.auth.mixins import LoginRequiredMixin, PermissionRequiredMixin
+from django.contrib.auth.mixins import LoginRequiredMixin, PermissionRequiredMixin, UserPassesTestMixin
 
+from .forms import ProductForm, OrderForm, GroupForm
 from .models import Product, Order
 
 
 class ShopIndexView(View):
+    """Главная страница магазина со списком продуктов."""
     def get(self, request: HttpRequest) -> HttpResponse:
-        products = [
-            ('Laptop', 1999),
-            ('Desktop', 2999),
-            ('Smartphone', 999),
+        """
+        Обработка GET-запросов для главной страницы магазина.
+
+        Args:
+            request (HttpRequest): HTTP-запрос от клиента.
+
+        Returns:
+            HttpResponse: HTML-страница с данными о продуктах.
+        """
+        products: list = [
+            ('laptop', 1999),
+            ('desktop', 2999),
+            ('smartphone', 999),
         ]
-        context = {
+        context: dict = {
             "time_running": default_timer(),
             "products": products,
         }
         return render(request, 'shopapp/shop-index.html', context=context)
 
 
-class ProductDetailsView(DetailView):
-    template_name = "shopapp/products-details.html"
+class GroupsListView(View):
+    """Представление для отображения и создания групп пользователей."""
+    def get(self, request: HttpRequest) -> HttpResponse:
+        """
+        Обработка GET-запросов и отображение всех существующих групп.
+
+        Args:
+            request (HttpRequest): HTTP-запрос от клиента.
+
+        Returns:
+            HttpResponse: HTML-страница со списком групп и формой добавления новой.
+        """
+        context: dict = {
+            "form": GroupForm(),
+            "groups": Group.objects.prefetch_related('permissions').all(),
+        }  # вытаскивает все существующие группы и показывает в шаблоне
+        return render(request, 'shopapp/group-list.html', context=context)
+
+    def post(self, request: HttpRequest) -> HttpResponse:
+        """
+        Обработка POST-запросов и создание новой группы, если форма валидна.
+
+        Args:
+            request (HttpRequest): HTTP-запрос от клиента.
+
+        Returns:
+            HttpResponse: Перенаправление обратно на текущую страницу.
+        """
+        form = GroupForm(request.POST)
+        if form.is_valid():
+            form.save()
+        return redirect(request.path)
+
+
+class ProductsDetailsView(DetailView):
+    """Детальная информация о конкретном продукте."""
+    template_name = 'shopapp/product_details.html'
     model = Product
-    context_object_name = "product"
+    context_object_name = 'product'
 
 
 class ProductsListView(ListView):
-    template_name = "shopapp/products-list.html"
+    """Информация о всех продуктах."""
+    template_name = 'shopapp/product_list.html'
     # model = Product
-    context_object_name = "products"
-    queryset = Product.objects.filter(archived=False)
+    context_object_name = 'products'
+    queryset = Product.objects.filter(archived=False)  # убирает из списка заархивированные продукты
 
 
-class ProductCreateView(CreateView):
+class ProductsCreateView(PermissionRequiredMixin, CreateView):
+    """Создание нового продукта через форму."""
+    template_name = 'shopapp/product_form.html'
+    permission_required = 'shopapp.add_product'
     model = Product
-    fields = "name", "price", "description", "discount"
-    success_url = reverse_lazy("shopapp:products_list")
+    form_class = ProductForm  # создание полей через форму ProductForm
+    success_url = reverse_lazy("shopapp:product_list")
+
+    def form_valid(self, form):
+        form.instance.created_by = self.request.user
+        return super().form_valid(form)
 
 
-class ProductUpdateView(UpdateView):
+class ProductUpdateView(UserPassesTestMixin, UpdateView):
+    """Редактирование информации о продукте."""
     model = Product
-    fields = "name", "price", "description", "discount"
-    template_name_suffix = "_update_form"
+    form_class = ProductForm
+    template_name_suffix = '_update_form'
 
-    def get_success_url(self):
+    def test_func(self):
+        obj = self.get_object()
+        return self.request.user.is_superuser or (
+                self.request.user.has_perm('shopapp.change_product') and
+                obj.created_by == self.request.user
+        )
+
+    def get_success_url(self) -> str:
+        """
+        Возврат URL для перенаправления после успешного обновления продукта.
+
+        Returns:
+            str: URL детальной страницы обновленного продукта.
+        """
         return reverse(
             "shopapp:product_details",
-            kwargs={"pk": self.object.pk},
+            kwargs={"pk": self.object.pk}
         )
 
 
 class ProductDeleteView(DeleteView):
+    """Архивирование (мягкое удаление) продукта."""
     model = Product
-    success_url = reverse_lazy("shopapp:products_list")
+    success_url = reverse_lazy("shopapp:product_list")
+    template_name = 'shopapp/product_confirm_delete.html'
 
-    def form_valid(self, form):
-        success_url = self.get_success_url()
-        self.object.archived = True
+    def form_valid(self, form) -> HttpResponseRedirect:
+        """
+        Пометка продукта как архивированный вместо удаления.
+
+        Args:
+            form (Form): Подтверждающая форма удаления.
+
+        Returns:
+            HttpResponseRedirect: Перенаправление на страницу списка продуктов.
+        """
+        susses_url = self.get_success_url()
+        self.object.archived = True  # продукт будет архивироваться, а не удаляться
         self.object.save()
-        return HttpResponseRedirect(success_url)
+        return HttpResponseRedirect(susses_url)
 
 
-class OrdersListView(LoginRequiredMixin, ListView):
+class ProductDataExportView(View):
+    def get(self, request: HttpRequest) -> JsonResponse:
+        products = Product.objects.order_by('pk').all()
+        products_data = [
+            {
+                'pk': product.pk,
+                'name': product.name,
+                'price': product.price,
+                'archived': product.archived,
+            }
+            for product in products
+        ]
+        return JsonResponse({'products': products_data})
+
+
+class OrdersListView(LoginRequiredMixin, ListView):  # LoginRequiredMixin дает допуск к просмотру заказов только зарег пользов.
+    """Представление списка всех заказов."""
+    template_name = 'shopapp/order_list.html'
     queryset = (
         Order.objects
-        .select_related("user")
-        .prefetch_related("products")
+        .select_related('user')
+        .prefetch_related('products')
     )
 
 
-class OrderDetailView(PermissionRequiredMixin, DetailView):
-    permission_required = "shopapp.view_order"
+class OrdersDetailView(PermissionRequiredMixin, DetailView):
+    """Подробная информация о заказе."""
+    permission_required = 'shopapp.view_order'
+    template_name = 'shopapp/order_detail.html'
     queryset = (
         Order.objects
-        .select_related("user")
-        .prefetch_related("products")
+        .select_related('user')
+        .prefetch_related('products')
     )
+    context_object_name = 'object'
+
+
+class OrdersExportView(View):
+    def get(self, request: HttpRequest) -> JsonResponse:
+        orders = Order.objects.select_related('user').prefetch_related('products').all()
+        orders_data = [
+            {
+                'id': order.pk,
+                'delivery_address': order.delivery_address,
+                'promocode': order.promocode,
+                'user_id': order.user.pk,
+                'products': [product.pk for product in order.products.all()],
+            }
+            for order in orders
+        ]
+        return JsonResponse({'orders': orders_data})
+
+
+class OrderCreateView(CreateView):
+    """Создание нового заказа на товары."""
+    template_name = 'shopapp/create_order.html'
+    model = Order
+    form_class = OrderForm
+    success_url = reverse_lazy("shopapp:order_list")
+
+
+class OrderUpdateView(UpdateView):
+    """Редактирование существующего заказа."""
+    template_name_suffix = '_update_form'  # Использует order_update_form.html
+    model = Order
+    form_class = OrderForm
+
+    def get_success_url(self) -> str:
+        """
+        Возврат URL страницы заказа после обновления.
+
+        Returns:
+            str: URL заказа.
+        """
+        return reverse("shopapp:order_details", kwargs={"pk": self.object.pk})
+
+
+class OrderDeleteView(DeleteView):
+    """Удаление заказа."""
+    template_name = 'shopapp/order_confirm_delete.html'
+    model = Order
+    success_url = reverse_lazy("shopapp:order_list")
+
+
+orders_export_view = user_passes_test(lambda u: u.is_staff)(OrdersExportView.as_view())
