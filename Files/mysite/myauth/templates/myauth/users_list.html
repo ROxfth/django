@@ -1,0 +1,18 @@
+{% extends "myauth/base.html" %}
+
+{% block title %}
+    Users List
+{% endblock %}
+
+{% block body %}
+    <h1>Users List</h1>
+    {% if users %}
+        <ul>
+        {% for u in users %}
+            <li><a href="{% url 'accounts:profile_detail' user_pk=u.pk %}">{{ u.username }}</a></li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>No users found</p>
+    {% endif %}
+{% endblock %}
