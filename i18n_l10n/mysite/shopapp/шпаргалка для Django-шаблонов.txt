@@ -1,0 +1,100 @@
+🔹 Шпаргалка: фильтры Django Templates
+
+📏 Работа со строками и коллекциями
+{{ value|length }}               → длина строки, списка, queryset.
+{{ value|slice:":7" }}           → обрезать до первых 7 символов ("abcdefg" → "abcdefg").
+{{ value|truncatechars:10 }}     → обрезать до 10 символов с многоточием.
+{{ value|truncatewords:5 }}      → оставить только 5 слов.
+{{ value|default:"N/A" }}        → значение по умолчанию, если пусто/None.
+{{ value|default_if_none:"-" }}  → значение по умолчанию только если None.
+{{ value|join:", " }}            → объединить список в строку.
+{{ value|pluralize }}            → добавляет "s", если значение > 1 (1 comment, 2 comments).
+
+🔠 Регистры и текст
+{{ value|upper }}     → ВСЕ ЗАГЛАВНЫЕ.
+{{ value|lower }}     → все строчные.
+{{ value|title }}     → Каждое Слово С Заглавной.
+{{ value|capfirst }}  → Первая буква заглавная.
+
+📅 Даты и время
+{{ value|date:"d.m.Y" }}     → формат даты (25.09.2025).
+{{ value|date:"l, d F Y" }}  → Четверг, 25 сентября 2025.
+{{ value|time:"H:i" }}       → только время (14:35).
+{{ value|timesince }}        → «3 дня назад».
+{{ value|timeuntil }}        → «через 2 часа».
+
+💰 Числа
+{{ value|floatformat:2 }}   → округлить до 2 знаков (3.14159 → 3.14).
+{{ value|intcomma }}        → формат с разделением разрядов (12345 → 12,345).
+{{ value|filesizeformat }}  → формат размера файла (1234567 → 1.2 MB).
+
+🔐 Безопасность и HTML
+{{ value|escape }}        → экранировать HTML (<b> → &lt;b&gt;).
+{{ value|safe }}          → показать HTML как есть (будет <b>жирный</b>).
+{{ value|linebreaks }}    → превращает \n в <p> и <br>.
+{{ value|linebreaksbr }}  → превращает \n в <br>.
+
+🛠️ Прочее
+{{ value|yesno:"Да,Нет,Может быть" }}  → отображает «Да» / «Нет» в зависимости от булевого значения.
+{{ value|add:"5" }}                    → прибавить число (например, 10|add:"5" → 15).
+{{ value|dictsort:"name" }}            → отсортировать список словарей по ключу name.
+
+👉 Эти фильтры можно комбинировать, например:
+{{ username|default:"Guest"|upper }} - Выведет GUEST, если имя пустое.
+
+
+
+🔹 Шпаргалка: теги Django Templates
+📦 Базовые блоки
+{% block content %} ... {% endblock %}  → определение блока, который можно переопределить в дочерних шаблонах.
+{% extends "base.html" %}               → наследование от другого шаблона.
+{% include "header.html" %}             → вставка другого шаблона (как «подшаблон»).
+
+🔄 Управление логикой
+{% if condition %} ... {% endif %}                          → условие.
+{% if condition %} ... {% else %} ... {% endif %}           → условие с альтернативой.
+{% ifchanged var %} ... {% endifchanged %}                  → выполняется только если значение изменилось в цикле.
+{% for item in list %} ... {% endfor %}                     → цикл по списку.
+{% for item in list %}{% empty %}Нет элементов{% endfor %}  → цикл + fallback, если список пуст.
+{% with total=items.count %}{{ total }}{% endwith %}        → временная переменная внутри блока.
+
+🔗 Работа с URL и статикой
+{% url 'shop:product_detail' product.id %}  → сгенерировать URL по имени маршрута.
+{% static 'css/style.css' %}                → подключить статический файл.
+
+⚠️ Чтобы работал {% static %}, нужно добавить в начало шаблона:
+{% load static %}
+
+📅 Даты и время
+{% now "Y-m-d H:i" %}    → текущая дата/время (2025-09-25 17:30).
+
+🔄 Наследование и организация
+{% comment %} ... {% endcomment %}            → комментарий в шаблоне (не попадёт в HTML).
+{% autoescape off %} ... {% endautoescape %}  → отключает автоэкранирование HTML.
+
+⚡ Продвинутое
+{% regroup queryset by category as grouped %}                    → группировка объектов по полю.
+{% for g in grouped %}{{ g.grouper }}: {{ g.list }}{% endfor %}  → перебор сгруппированных.
+
+🛠 Пример типового шаблона
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+  <h1>Список товаров</h1>
+
+  <ul>
+  {% for product in products %}
+      <li>
+        <a href="{% url 'shop:detail' product.id %}">
+          {{ product.name }}
+        </a>
+      </li>
+  {% empty %}
+      <li>Нет товаров</li>
+  {% endfor %}
+  </ul>
+
+  <p>Сегодня: {% now "d.m.Y" %}</p>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+{% endblock %}
