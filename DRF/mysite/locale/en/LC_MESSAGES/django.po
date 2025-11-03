@@ -1,0 +1,164 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-28 14:41+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: myauth/views.py:19
+msgid "welcome hello world"
+msgstr ""
+
+#: myauth/views.py:25
+#, python-brace-format
+msgid "one product"
+msgid_plural "{count} products"
+msgstr[0] "{count} product"
+msgstr[1] "{count} products"
+
+#: mysite/settings.py:132
+msgid "English"
+msgstr ""
+
+#: mysite/settings.py:133
+msgid "Russian"
+msgstr ""
+
+#: shopapp/models.py:15 shopapp/templates/shopapp/product_details.html:11
+msgid "Product"
+msgstr ""
+
+#: shopapp/models.py:16 shopapp/templates/shopapp/product_list.html:9
+msgid "Products"
+msgstr ""
+
+#: shopapp/models.py:58
+msgid "Order"
+msgstr ""
+
+#: shopapp/models.py:59
+msgid "Orders"
+msgstr ""
+
+#: shopapp/templates/shopapp/product_details.html:6
+#, python-format
+msgid "Product #%(product.pk)s"
+msgstr ""
+
+#: shopapp/templates/shopapp/product_details.html:16
+msgid "Description"
+msgstr ""
+
+#: shopapp/templates/shopapp/product_details.html:17
+msgid "No description"
+msgstr ""
+
+#: shopapp/templates/shopapp/product_details.html:21
+#: shopapp/templates/shopapp/product_list.html:24
+msgid "Price"
+msgstr ""
+
+#: shopapp/templates/shopapp/product_details.html:25
+#: shopapp/templates/shopapp/product_list.html:26
+msgid "Discount"
+msgstr ""
+
+#: shopapp/templates/shopapp/product_details.html:29
+#: shopapp/templates/shopapp/product_list.html:25
+msgid "no discount"
+msgstr ""
+
+#: shopapp/templates/shopapp/product_details.html:34
+msgid "Archived"
+msgstr ""
+
+#: shopapp/templates/shopapp/product_details.html:36
+msgid "Yes"
+msgstr ""
+
+#: shopapp/templates/shopapp/product_details.html:38
+msgid "No"
+msgstr ""
+
+#: shopapp/templates/shopapp/product_details.html:49
+msgid "Images"
+msgstr ""
+
+#: shopapp/templates/shopapp/product_details.html:53
+#, python-format
+msgid ""
+"\n"
+"                    There is %(counter)s image available for this product.\n"
+"                "
+msgid_plural ""
+"\n"
+"                    There are %(counter)s images available for this "
+"product.\n"
+"                "
+msgstr[0] ""
+msgstr[1] ""
+
+#: shopapp/templates/shopapp/product_details.html:79
+msgid "Update product"
+msgstr ""
+
+#: shopapp/templates/shopapp/product_details.html:85
+msgid "Archive product"
+msgstr ""
+
+#: shopapp/templates/shopapp/product_details.html:91
+msgid "Back to products list"
+msgstr ""
+
+#: shopapp/templates/shopapp/product_list.html:5
+msgid "Products List"
+msgstr ""
+
+#: shopapp/templates/shopapp/product_list.html:12
+#, python-format
+msgid ""
+"\n"
+"                There is only one product.\n"
+"                "
+msgid_plural ""
+"\n"
+"                There are %(product_count)s products.\n"
+"            "
+msgstr[0] ""
+msgstr[1] ""
+
+#: shopapp/templates/shopapp/product_list.html:23
+msgctxt "product name"
+msgid "Name"
+msgstr ""
+
+#: shopapp/templates/shopapp/product_list.html:37
+msgid "Create a new product"
+msgstr ""
+
+#: shopapp/templates/shopapp/product_list.html:43
+#, python-format
+msgid ""
+"\n"
+"            <h3>No products yet</h3>\n"
+"            <a href=\"%(create_product_url)s\">\n"
+"            Create a new one</a>\n"
+"        "
+msgstr ""
+
+#: shopapp/views.py:16 shopapp/views.py:87
+msgid "No images uploaded yet"
+msgstr ""

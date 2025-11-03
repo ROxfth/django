@@ -1,0 +1,23 @@
+{% extends "myauth/base.html" %}
+
+{% block title %}
+    Profile: {{ object.username }}
+{% endblock %}
+
+{% block body %}
+    <h1>Profile: {{ object.username }}</h1>
+    <p>Username: {{ object.username }}</p>
+    <p>First name: {{ object.first_name|default:"No first name" }}</p>
+    <p>Last name: {{ object.last_name|default:"No last name" }}</p>
+    <p>Email: {{ object.email|default:"No email" }}</p>
+    <p>Bio: {{ object.profile.bio|default:"No bio" }}</p>
+    <p>Agreement accepted: {{ object.profile.agrement_accepted }}</p>
+    {% if object.profile.avatar %}
+        <img src="{{ object.profile.avatar.url }}" alt="User Avatar" style="max-width: 200px;">
+    {% else %}
+        <p>No avatar</p>
+    {% endif %}
+    {% if user.is_authenticated and user.is_staff or user.pk == object.pk %}
+        <p><a href="{% url 'accounts:profile_update' user_pk=object.pk %}">Update Profile</a></p>
+    {% endif %}
+{% endblock %}

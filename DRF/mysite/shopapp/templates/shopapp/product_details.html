@@ -1,0 +1,94 @@
+{% extends 'shopapp/base.html' %}
+{% load i18n %}
+{% load static %}
+
+{% block title %}
+    {% blocktranslate %}Product #{{ product.pk }}{% endblocktranslate %}
+{% endblock %}
+
+{% block body %}
+    <h1>
+        {% translate "Product" %} <strong>{{ product.name }}</strong>
+    </h1>
+
+    <div>
+        <div>
+            {% translate "Description" %}:
+            <em>{{ product.description|default:_("No description") }}</em>
+        </div>
+
+        <div>
+            {% translate "Price" %}: {{ product.price }}
+        </div>
+
+        <div>
+            {% translate "Discount" %}:
+            {% if product.discount %}
+                {{ product.discount }}%
+            {% else %}
+                {% translate "no discount" %}
+            {% endif %}
+        </div>
+
+        <div>
+            {% translate "Archived" %}:
+            {% if product.archived %}
+                {% translate "Yes" %}
+            {% else %}
+                {% translate "No" %}
+            {% endif %}
+        </div>
+    </div>
+
+    {% if product.preview %}
+        <div>
+            <img src="{{ product.preview.url }}" alt="{{ product.name }}">
+        </div>
+    {% endif %}
+
+    <h3>{% translate "Images" %}:</h3>
+    {% with images_count=product.images.count %}
+        {% if images_count > 0 %}
+            <div>
+                {% blocktranslate count counter=images_count %}
+                    There is {{ counter }} image available for this product.
+                {% plural %}
+                    There are {{ counter }} images available for this product.
+                {% endblocktranslate %}
+            </div>
+
+            <div>
+                {% for img in product.images.all %}
+                    <div>
+                        <img src="{{ img.image.url }}" alt="{{ img.description|default:'Image' }}">
+                        {% if img.description %}
+                            <div><small>{{ img.description }}</small></div>
+                        {% endif %}
+                    </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <div>
+                {{ no_images_message }}
+            </div>
+        {% endif %}
+    {% endwith %}
+
+    <div>
+        <a href="{% url 'shopapp:product_update' pk=product.pk %}">
+            {% translate "Update product" %}
+        </a>
+    </div>
+
+    <div>
+        <a href="{% url 'shopapp:product_delete' pk=product.pk %}">
+            {% translate "Archive product" %}
+        </a>
+    </div>
+
+    <div>
+        <a href="{% url 'shopapp:product_list' %}">
+            {% translate "Back to products list" %}
+        </a>
+    </div>
+{% endblock %}
