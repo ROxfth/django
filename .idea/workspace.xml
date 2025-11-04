@@ -203,6 +203,7 @@
       <workItem from="1761895827218" duration="6577000" />
       <workItem from="1761981547932" duration="452000" />
       <workItem from="1762156030344" duration="356000" />
+      <workItem from="1762253998085" duration="495000" />
     </task>
     <task id="LOCAL-00001" summary="add file hello_world">
       <option name="closed" value="true" />
@@ -428,7 +429,15 @@
       <option name="project" value="LOCAL" />
       <updated>1762156310090</updated>
     </task>
-    <option name="localTasksCounter" value="29" />
+    <task id="LOCAL-00029" summary="homework is done">
+      <option name="closed" value="true" />
+      <created>1762254202511</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1762254202511</updated>
+    </task>
+    <option name="localTasksCounter" value="30" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
