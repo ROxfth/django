@@ -57,7 +57,7 @@ class OrderViewSet(ModelViewSet):
         DjangoFilterBackend,
         OrderingFilter,
     ]
-    search_fields: list[str] = ['user', 'products']
+    search_fields: list[str] = ['delivery_address', 'promocode', 'user__username']
     filterset_fields: list[str] = [
         'delivery_address',
         'promocode',
@@ -65,10 +65,7 @@ class OrderViewSet(ModelViewSet):
         'user',
         'products',
     ]
-    ordering_fields: list[str] = [
-        'user',
-        'products',
-    ]
+    ordering_fields: list[str] = ['created_at', 'user__username']
 
 
 class ShopIndexView(View):
