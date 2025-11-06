@@ -21,6 +21,7 @@
         <option value="$MODULE_DIR$/CBV/mysite/shopapp/templates" />
         <option value="$MODULE_DIR$/CBV/mysite/requestdataapp/templates" />
         <option value="$MODULE_DIR$/Auth/mysite/myauth/templates" />
+        <option value="$MODULE_DIR$/16/mysite/blogapp/templates" />
       </list>
     </option>
   </component>
