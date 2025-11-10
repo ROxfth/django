@@ -1,8 +1,14 @@
 from django.urls import path
 
-from myapiapp import views
+from .views import (
+    hello_world_view,
+    GroupListView,
+)
 
+app_name = 'myapiapp'
 urlpatterns = [
-    path('hello/', views.hello_world_view),
-    path('groups/', views.GroupsListView.as_view()),
+    path('hello/', hello_world_view, name='hello'),
+    path('groups/', GroupListView.as_view(), name='groups'),
 ]
+
+
