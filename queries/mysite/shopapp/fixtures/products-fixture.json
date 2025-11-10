@@ -3,36 +3,156 @@
     "model": "shopapp.product",
     "pk": 1,
     "fields": {
-      "name": "Laptop",
-      "description": "some description",
-      "price": "1999.00",
+      "name": "laptop",
+      "description": "laptop - это ультратонкий, лёгкий и мощный ноутбук, созданный для работы и путешествий. Корпус из алюминиевого сплава весит всего 1,3 кг, а толщина — 16,9 мм, что делает устройство удобным для повседневного ношения.\r\n\r\nХарактеристики:\r\n\r\n💡 Дисплей: 14\" OLED, 2.8K (2880×1800), 90 Гц, 100% DCI-P3\r\n\r\n⚙️ Процессор: Intel Core i7-1360P (12-ядерный, до 5.0 ГГц)\r\n\r\n🧠 Память: 16 ГБ LPDDR5\r\n\r\n💾 Накопитель: 1 ТБ SSD NVMe\r\n\r\n🎮 Графика: Intel Iris Xe\r\n\r\n🔋 Батарея: до 14 часов автономной работы\r\n\r\n🔈 Аудио: Harman Kardon, Dolby Atmos\r\n\r\n⚡ Порты: 2× Thunderbolt 4, HDMI 2.1, USB-A 3.2, 3.5 мм аудио, microSD\r\n\r\n🧭 ОС: Windows 11 Home",
+      "price": "5654.00",
       "discount": 0,
-      "created_at": "2022-07-24T11:20:36.181Z",
-      "archived": true
+      "created_at": "2025-10-01T13:58:56.159Z",
+      "archived": false,
+      "created_by": 1
     }
   },
   {
     "model": "shopapp.product",
     "pk": 2,
     "fields": {
-      "name": "Desktop (new)",
-      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent molestie purus libero, feugiat cursus ligula placerat sagittis. In tristique condimentum nibh, eget pulvinar justo hendrerit vitae. Cras faucibus metus quam, at congue lacus varius id. Sed dapibus quam neque, id efficitur justo cursus ac. Phasellus in felis bibendum, tincidunt quam non, scelerisque mauris. Maecenas nec bibendum diam. Aenean at vestibulum diam. Cras ac dolor placerat, feugiat libero venenatis, aliquet eros. Nam eget vehicula nisl. Nulla dolor nulla, porta non purus at, suscipit imperdiet eros. Nulla sed tellus libero. Donec tempor tortor at dui interdum luctus. Nam porta diam ut velit luctus tempor. Maecenas tristique a quam eu lobortis.\r\nPhone: +123456",
-      "price": "2399.00",
-      "discount": 15,
-      "created_at": "2022-07-24T11:20:36.181Z",
-      "archived": false
+      "name": "desktop",
+      "description": "",
+      "price": "4552.00",
+      "discount": 10,
+      "created_at": "2025-10-01T13:58:56.159Z",
+      "archived": true,
+      "created_by": 1
     }
   },
   {
     "model": "shopapp.product",
     "pk": 3,
     "fields": {
-      "name": "Smartphone",
-      "description": "",
-      "price": "987.00",
+      "name": "smartphone",
+      "description": "Флагманский смартфон 2025 года.",
+      "price": "442.00",
       "discount": 25,
-      "created_at": "2022-07-24T11:20:36.181Z",
-      "archived": true
+      "created_at": "2025-10-01T13:58:56.159Z",
+      "archived": false,
+      "created_by": 1
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 4,
+    "fields": {
+      "name": "34aerga",
+      "description": "adrgaedrbv44444444444444",
+      "price": "234.00",
+      "discount": 10,
+      "created_at": "2025-10-08T15:56:53.490Z",
+      "archived": true,
+      "created_by": 1
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 5,
+    "fields": {
+      "name": "Phone",
+      "description": "super phone(great)",
+      "price": "1234.00",
+      "discount": 0,
+      "created_at": "2025-10-09T08:38:42.832Z",
+      "archived": false,
+      "created_by": 1
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 6,
+    "fields": {
+      "name": "Phone 2",
+      "description": "Phone 2 super",
+      "price": "995.35",
+      "discount": 5,
+      "created_at": "2025-10-09T11:54:35.035Z",
+      "archived": false,
+      "created_by": 1
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 7,
+    "fields": {
+      "name": "Tabet",
+      "description": "Tabet super-puper",
+      "price": "1000.99",
+      "discount": 50,
+      "created_at": "2025-10-09T11:57:29.729Z",
+      "archived": false,
+      "created_by": 1
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 8,
+    "fields": {
+      "name": "Phone 6",
+      "description": "Самый новый телефон",
+      "price": "1234.00",
+      "discount": 10,
+      "created_at": "2025-10-16T13:53:02.574Z",
+      "archived": false,
+      "created_by": 1
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 9,
+    "fields": {
+      "name": "Phone 6",
+      "description": "Самый новый телефон",
+      "price": "1234.00",
+      "discount": 10,
+      "created_at": "2025-10-16T13:53:12.126Z",
+      "archived": false,
+      "created_by": 1
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 11,
+    "fields": {
+      "name": "Phone 22",
+      "description": "плохой телефон",
+      "price": "122.00",
+      "discount": 70,
+      "created_at": "2025-10-16T14:15:10.256Z",
+      "archived": true,
+      "created_by": 1
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 12,
+    "fields": {
+      "name": "laptop 5",
+      "description": "laptop 5",
+      "price": "1000.00",
+      "discount": 20,
+      "created_at": "2025-10-16T14:17:52.437Z",
+      "archived": false,
+      "created_by": 1
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 13,
+    "fields": {
+      "name": "123",
+      "description": "123321",
+      "price": "123.00",
+      "discount": 12,
+      "created_at": "2025-10-17T08:56:37.977Z",
+      "archived": true,
+      "created_by": 1
     }
   }
 ]

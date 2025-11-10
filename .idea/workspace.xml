@@ -5,13 +5,129 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7011ee7c-5813-46fe-b648-f064941259bc" name="Changes" comment="homework is done">
-      <change afterPath="$PROJECT_DIR$/Docs/mysite/shopapp/шпаргалка для Django-шаблонов.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/python_django.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/python_django.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/blogapp/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/blogapp/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/blogapp/apps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/blogapp/migrations/0001_initial.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/blogapp/migrations/0002_category.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/blogapp/migrations/0003_tag.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/blogapp/migrations/0004_article.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/blogapp/migrations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/blogapp/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/blogapp/templates/blogapp/article_list.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/blogapp/templates/blogapp/base.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/blogapp/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/blogapp/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/blogapp/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/locale/en/LC_MESSAGES/django.po" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/locale/ru/LC_MESSAGES/django.po" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/myapiapp/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/myapiapp/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/myapiapp/apps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/myapiapp/migrations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/myapiapp/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/myapiapp/serializers.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/myapiapp/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/myapiapp/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/myapiapp/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/myauth/forms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/myauth/management/commands/bind_user.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/myauth/migrations/0002_profile_avatar.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/myauth/templates/myauth/profile_detail.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/myauth/templates/myauth/profile_update.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/myauth/templates/myauth/users_list.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/queries.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/requestdataapp/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/requestdataapp/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/requestdataapp/apps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/requestdataapp/forms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/requestdataapp/middlewares.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/requestdataapp/migrations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/requestdataapp/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/requestdataapp/templates/requestdataapp/base.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/requestdataapp/templates/requestdataapp/file-upload.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/requestdataapp/templates/requestdataapp/request-query-params.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/requestdataapp/templates/requestdataapp/user-bio-form.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/requestdataapp/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/requestdataapp/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/requestdataapp/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/shopapp/fixtures/orders-fixture.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/shopapp/fixtures/users-fixture.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/shopapp/management/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/shopapp/management/commands/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/shopapp/management/commands/agg.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/shopapp/management/commands/bulk_actions.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/shopapp/management/commands/selecting_fields.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/shopapp/migrations/0008_product_created_by.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/shopapp/migrations/0009_order_receipt.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/shopapp/migrations/0010_product_preview.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/shopapp/migrations/0011_productimage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/shopapp/migrations/0012_alter_order_options_alter_product_options_and_more.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/create_order.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/group-list.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/order_confirm_delete.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/order_update_form.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/product_details.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/product_list.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/shopapp/шпаргалка для Django-шаблонов.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/uploads/avatars/user_1/ava.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/uploads/avatars/user_6/6bed83108daf11ee98e0ca123cab517e_upscaled.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/uploads/orders/receipts/info.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/uploads/products/product_13/preview/bf544654-e5e5-11ef-b595-02420a00066a.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/uploads/products/product_13/preview/scrin2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/uploads/products/product_13/preview/scrin5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/uploads/products/product_13/preview/scrin7.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/uploads/products/product_4/preview/i.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/uploads/products/product_5/preview/3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/uploads/products/product_6/preview/1.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/queries/mysite/uploads/products/product_6/preview/1.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Docs/mysite/mysite/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/Docs/mysite/mysite/settings.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Docs/mysite/mysite/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/Docs/mysite/mysite/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/manage.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/manage.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/myauth/migrations/0001_initial.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/myauth/migrations/0001_initial.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/myauth/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/myauth/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/myauth/templates/myauth/about-me.html" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/myauth/templates/myauth/about-me.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/myauth/templates/myauth/base.html" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/myauth/templates/myauth/base.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/myauth/templates/myauth/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/myauth/templates/myauth/login.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/myauth/templates/myauth/register.html" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/myauth/templates/myauth/register.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/myauth/tests.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/myauth/tests.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/myauth/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/myauth/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/myauth/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/myauth/views.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/mysite/asgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/mysite/asgi.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/mysite/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/mysite/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/mysite/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/mysite/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/mysite/wsgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/mysite/wsgi.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp-fixtures.json" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp-fixtures.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/admin.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/admin_mixins.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/admin_mixins.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/fixtures/products-fixture.json" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/fixtures/products-fixture.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/forms.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/forms.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/management/commands/create_order.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/management/commands/create_order.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/management/commands/create_products.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/management/commands/create_products.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/management/commands/update_order.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/management/commands/update_order.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/migrations/0001_initial.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/migrations/0001_initial.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/migrations/0002_product_created_at_product_discount_product_price.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/migrations/0002_product_created_at_product_discount_product_price.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/migrations/0003_product_archived.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/migrations/0003_product_archived.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/migrations/0004_order.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/migrations/0004_order.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/migrations/0005_order_user.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/migrations/0005_order_user.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/migrations/0006_order_products.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/migrations/0006_order_products.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/migrations/0007_alter_product_options.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/migrations/0007_alter_product_options.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/serializers.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/serializers.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/base.html" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/base.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/order_detail.html" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/order_detail.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/order_list.html" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/order_list.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/product_confirm_delete.html" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/product_confirm_delete.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/product_form.html" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/product_form.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/product_update_form.html" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/product_update_form.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/products-list.html" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/products-list.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/shop-index.html" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/templates/shopapp/shop-index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/tests.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/tests.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/utils.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/utils.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/mysite/shopapp/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/queries/mysite/shopapp/views.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/queries/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,33 +162,35 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;Python tests.Python tests for tests.AddTwoNumTestCase.executor&quot;: &quot;Coverage&quot;,
-    &quot;Python tests.Python tests for tests.ProductCreateViewTestCase.executor&quot;: &quot;Coverage&quot;,
-    &quot;Python tests.Python tests for tests.ProductCreateViewTestCase.test_create_product.executor&quot;: &quot;Coverage&quot;,
-    &quot;Python.123.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/mrm/develop/python_django/16&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_MARK_IGNORED_FILES_AS_EXCLUDED": "true",
+    "DefaultHtmlFileTemplate": "HTML File",
+    "Python tests.Python tests for tests.AddTwoNumTestCase.executor": "Coverage",
+    "Python tests.Python tests for tests.ProductCreateViewTestCase.executor": "Coverage",
+    "Python tests.Python tests for tests.ProductCreateViewTestCase.test_create_product.executor": "Coverage",
+    "Python.123.executor": "Run",
+    "Python.demo.executor": "Profiler",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "/home/mrm/develop/python_django/queries",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.keymap",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/17" />
       <recent name="$PROJECT_DIR$/16" />
       <recent name="$PROJECT_DIR$/Docs" />
       <recent name="$PROJECT_DIR$/DRF" />
       <recent name="$PROJECT_DIR$/i18n_l10n" />
-      <recent name="$PROJECT_DIR$" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/HTML_CSS/materials" />
@@ -82,7 +200,7 @@
       <recent name="$PROJECT_DIR$/6,6" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.123">
+  <component name="RunManager" selected="Python.demo">
     <configuration name="123" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="python_django" />
       <option name="ENV_FILES" value="" />
@@ -98,6 +216,29 @@
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/123.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="demo" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="python_django" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/17" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/17/demo.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -156,6 +297,7 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.demo" />
         <item itemvalue="Python.123" />
         <item itemvalue="Python tests.Python tests for tests.ProductCreateViewTestCase" />
         <item itemvalue="Python tests.Python tests for tests.ProductCreateViewTestCase.test_create_product" />
@@ -213,7 +355,8 @@
       <workItem from="1762156030344" duration="356000" />
       <workItem from="1762253998085" duration="842000" />
       <workItem from="1762329184995" duration="16031000" />
-      <workItem from="1762416343945" duration="709000" />
+      <workItem from="1762416343945" duration="13167000" />
+      <workItem from="1762762505978" duration="415000" />
     </task>
     <task id="LOCAL-00001" summary="add file hello_world">
       <option name="closed" value="true" />
@@ -455,7 +598,15 @@
       <option name="project" value="LOCAL" />
       <updated>1762254767047</updated>
     </task>
-    <option name="localTasksCounter" value="31" />
+    <task id="LOCAL-00031" summary="homework is done">
+      <option name="closed" value="true" />
+      <created>1762417306976</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1762417306976</updated>
+    </task>
+    <option name="localTasksCounter" value="32" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -483,5 +634,6 @@
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/python_django$123.coverage" NAME="123 Coverage Results" MODIFIED="1761898430975" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/python_django$demo.coverage" NAME="demo Coverage Results" MODIFIED="1762430378106" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/17" />
   </component>
 </project>
