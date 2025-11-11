@@ -1,0 +1,61 @@
+2025-11-06 11:52:03,122 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/17/mysite/mysite/settings.py changed, reloading.
+2025-11-06 11:52:03,391 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-06 11:52:29,075 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/17/mysite/mysite/settings.py changed, reloading.
+2025-11-06 11:52:29,372 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-06 11:54:18,856 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/17/mysite/mysite/settings.py changed, reloading.
+2025-11-06 12:39:19,596 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-06 12:39:26,602 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-10 10:12:36,603 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-10 10:15:27,216 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/17/mysite/shopapp/views.py changed, reloading.
+2025-11-10 10:15:27,586 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-10 10:15:42,043 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/17/mysite/shopapp/views.py changed, reloading.
+2025-11-10 10:15:42,387 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-10 10:16:11,271 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/17/mysite/shopapp/views.py changed, reloading.
+2025-11-10 10:16:11,608 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-10 10:16:39,434 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/17/mysite/shopapp/views.py changed, reloading.
+2025-11-10 10:16:39,753 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-10 10:16:47,642 [ERROR] django.request: Internal Server Error: /ru/shop/products/export/
+Traceback (most recent call last):
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/views/generic/base.py", line 144, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/mrm/develop/python_django/17/mysite/shopapp/views.py", line 258, in get
+    name = elem['nyme']
+           ~~~~^^^^^^^^
+KeyError: 'nyme'
+2025-11-10 10:18:10,319 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/17/mysite/shopapp/views.py changed, reloading.
+2025-11-10 10:18:10,648 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-10 11:12:13,769 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/17/mysite/mysite/settings.py changed, reloading.
+2025-11-10 11:12:14,087 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-10 11:12:26,622 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/17/mysite/mysite/settings.py changed, reloading.
+2025-11-10 11:12:27,008 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-10 11:12:59,048 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/17/mysite/mysite/settings.py changed, reloading.
+2025-11-10 11:12:59,433 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-10 11:13:23,985 [WARNING] django.request: Not Found: /favicon.ico
+2025-11-10 11:14:02,086 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/17/mysite/shopapp/views.py changed, reloading.
+2025-11-10 11:14:03,083 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-10 11:14:06,947 [ERROR] django.request: Internal Server Error: /ru/shop/products/export/
+Traceback (most recent call last):
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/views.py", line 94, in sentry_wrapped_callback
+    return callback(request, *args, **kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/views/generic/base.py", line 144, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/mrm/develop/python_django/17/mysite/shopapp/views.py", line 258, in get
+    name = elem['nyme']
+           ~~~~^^^^^^^^
+KeyError: 'nyme'
+2025-11-10 11:15:41,635 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/17/mysite/shopapp/views.py changed, reloading.
+2025-11-10 11:15:41,999 [INFO] django.utils.autoreload: Watching for file changes with StatReloader

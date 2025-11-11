@@ -1,20 +1,31 @@
-{% extends 'myauth/base.html' %}
+{% extends "myauth/base.html" %}
 
 {% block title %}
-  About me
+    About me
 {% endblock %}
 
-
 {% block body %}
-  <h1>User info</h1>
-  {% if user.is_authenticated %}
-    <h2>Detail</h2>
-    <p>Username: {{ user.username }}</p>
-    <p>First name: {{ user.first_name }}</p>
-    <p>Last name: {{ user.last_name }}</p>
-    <p>Email: {{ user.email }}</p>
-    <p>Bio: {{ user.profile.bio }}</p>
-  {% else %}
-    <h2>User is anonymous</h2>
-  {% endif %}
+    <h1>User info</h1>
+    {% if user.is_authenticated %}
+    	<h2>Detail</h2>
+        <p>Username: {{ user.username }}</p>
+        <p>First name: {{ user.first_name }}</p>
+        <p>Last name: {{ user.last_name }}</p>
+        <p>Email: {{ user.email }}</p>
+        <p>Bio: {{ user.profile.bio }}</p>
+        <p>Agreement accepted: {{ profile.agrement_accepted }}</p>
+        {% if profile.avatar %}
+            <img src="{{ profile.avatar.url }}" alt="User Avatar" style="max-width: 200px;">
+        {% else %}
+            <p>No avatar</p>
+        {% endif %}
+        <h2>Update Profile</h2>
+        <form method="post" enctype="multipart/form-data">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <input type="submit" value="Save Changes">
+        </form>
+    {% else %}
+        <h2>User is anonymous</h2>
+    {% endif %}
 {% endblock %}
