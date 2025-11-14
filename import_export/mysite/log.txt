@@ -1,0 +1,721 @@
+2025-11-11 10:37:17,618 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 10:37:44,830 [WARNING] django.request: Not Found: /favicon.ico
+2025-11-11 10:47:30,549 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 10:47:30,918 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 10:47:42,012 [ERROR] django.request: Internal Server Error: /admin/shopapp/product/
+Traceback (most recent call last):
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/views.py", line 41, in sentry_patched_render
+    return old_render(self)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/utils.py", line 1851, in runner
+    return sentry_patched_function(*args, **kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/templates.py", line 77, in rendered_content
+    return real_rendered_content.fget(self)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: shopapp/product_change_list.html
+2025-11-11 10:48:34,116 [ERROR] django.request: Internal Server Error: /admin/shopapp/product/
+Traceback (most recent call last):
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/views.py", line 41, in sentry_patched_render
+    return old_render(self)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/utils.py", line 1851, in runner
+    return sentry_patched_function(*args, **kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/templates.py", line 77, in rendered_content
+    return real_rendered_content.fget(self)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: shopapp/product_change_list.html
+2025-11-11 10:48:42,995 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 10:48:45,610 [ERROR] django.request: Internal Server Error: /admin/shopapp/product/
+Traceback (most recent call last):
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/views.py", line 41, in sentry_patched_render
+    return old_render(self)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/utils.py", line 1851, in runner
+    return sentry_patched_function(*args, **kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/templates.py", line 77, in rendered_content
+    return real_rendered_content.fget(self)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: shopapp/product_change_list.html
+2025-11-11 10:51:00,231 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 10:51:00,617 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:06:09,308 [ERROR] django.request: Internal Server Error: /admin/shopapp/product/import-products-csv/
+Traceback (most recent call last):
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/base.py", line 171, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/loader_tags.py", line 134, in render
+    compiled_parent = self.get_parent(context)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/loader_tags.py", line 131, in get_parent
+    return self.find_template(parent, context)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/loader_tags.py", line 109, in find_template
+    template, origin = context.template.engine.find_template(
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        template_name,
+        ^^^^^^^^^^^^^^
+        skip=history,
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/engine.py", line 163, in find_template
+    raise TemplateDoesNotExist(name, tried=tried)
+django.template.exceptions.TemplateDoesNotExist: admin/dase.html
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/views.py", line 94, in sentry_wrapped_callback
+    return callback(request, *args, **kwargs)
+  File "/home/mrm/develop/python_django/18/mysite/shopapp/admin.py", line 85, in import_csv
+    return render(request, "admin/csv_form.html", context)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/utils.py", line 1851, in runner
+    return sentry_patched_function(*args, **kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/templates.py", line 105, in render
+    return real_render(request, template_name, context, *args, **kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/backends/django.py", line 109, in render
+    reraise(exc, self.backend)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/backends/django.py", line 130, in reraise
+    raise new from exc
+django.template.exceptions.TemplateDoesNotExist: admin/dase.html
+2025-11-11 11:13:54,354 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:13:55,372 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:14:42,616 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:14:42,992 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:14:55,511 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:14:55,855 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:15:16,600 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:15:17,013 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:15:28,530 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:15:28,911 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:15:40,173 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:15:40,536 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:15:55,051 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:15:55,404 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:16:18,174 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:16:18,556 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:17:00,800 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:17:01,185 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:17:37,321 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:17:37,697 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:18:26,196 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:18:26,608 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:19:05,824 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:19:06,184 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:19:27,932 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:19:28,307 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:19:36,621 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:19:37,000 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:20:36,733 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:20:37,127 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:20:52,682 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:20:53,082 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:22:33,754 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:22:34,116 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:23:05,087 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:23:05,471 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:23:22,041 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:23:22,426 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:23:55,296 [ERROR] django.request: Internal Server Error: /admin/shopapp/product/import-products-csv/
+Traceback (most recent call last):
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/views.py", line 94, in sentry_wrapped_callback
+    return callback(request, *args, **kwargs)
+  File "/home/mrm/develop/python_django/18/mysite/shopapp/admin.py", line 105, in import_csv
+    Product(**row)
+    ~~~~~~~^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/models/base.py", line 569, in __init__
+    raise TypeError(
+    ...<2 lines>...
+    )
+TypeError: Product() got unexpected keyword arguments: 'nane'
+2025-11-11 11:25:26,609 [ERROR] django.request: Internal Server Error: /admin/shopapp/product/import-products-csv/
+Traceback (most recent call last):
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/sqlite3/base.py", line 360, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: NOT NULL constraint failed: shopapp_product.created_by_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/views.py", line 94, in sentry_wrapped_callback
+    return callback(request, *args, **kwargs)
+  File "/home/mrm/develop/python_django/18/mysite/shopapp/admin.py", line 108, in import_csv
+    Product.objects.bulk_create(products)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/models/query.py", line 823, in bulk_create
+    returned_columns = self._batched_insert(
+        objs_without_pk,
+    ...<4 lines>...
+        unique_fields=unique_fields,
+    )
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/models/query.py", line 1896, in _batched_insert
+    self._insert(
+    ~~~~~~~~~~~~^
+        item,
+        ^^^^^
+    ...<5 lines>...
+        returning_fields=self.model._meta.db_returning_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/models/query.py", line 1868, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/models/sql/compiler.py", line 1882, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/debug_toolbar/panels/sql/tracking.py", line 231, in execute
+    return self._record(super().execute, sql, params)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/debug_toolbar/panels/sql/tracking.py", line 157, in _record
+    return method(sql, params)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/utils.py", line 1851, in runner
+    return sentry_patched_function(*args, **kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/__init__.py", line 652, in execute
+    result = real_execute(self, sql, params)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/sqlite3/base.py", line 360, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: NOT NULL constraint failed: shopapp_product.created_by_id
+2025-11-11 11:27:37,651 [ERROR] django.request: Internal Server Error: /admin/shopapp/product/import-products-csv/
+Traceback (most recent call last):
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/sqlite3/base.py", line 360, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: NOT NULL constraint failed: shopapp_product.created_by_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/views.py", line 94, in sentry_wrapped_callback
+    return callback(request, *args, **kwargs)
+  File "/home/mrm/develop/python_django/18/mysite/shopapp/admin.py", line 108, in import_csv
+    Product.objects.bulk_create(products)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/models/query.py", line 823, in bulk_create
+    returned_columns = self._batched_insert(
+        objs_without_pk,
+    ...<4 lines>...
+        unique_fields=unique_fields,
+    )
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/models/query.py", line 1896, in _batched_insert
+    self._insert(
+    ~~~~~~~~~~~~^
+        item,
+        ^^^^^
+    ...<5 lines>...
+        returning_fields=self.model._meta.db_returning_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/models/query.py", line 1868, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/models/sql/compiler.py", line 1882, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/debug_toolbar/panels/sql/tracking.py", line 231, in execute
+    return self._record(super().execute, sql, params)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/debug_toolbar/panels/sql/tracking.py", line 157, in _record
+    return method(sql, params)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/utils.py", line 1851, in runner
+    return sentry_patched_function(*args, **kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/__init__.py", line 652, in execute
+    result = real_execute(self, sql, params)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/sqlite3/base.py", line 360, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: NOT NULL constraint failed: shopapp_product.created_by_id
+2025-11-11 11:32:28,836 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:32:29,259 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:33:23,023 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:33:23,396 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:33:41,134 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:33:41,521 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:34:51,770 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 11:34:52,168 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:35:41,827 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/models.py changed, reloading.
+2025-11-11 11:35:42,282 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:38:50,835 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/models.py changed, reloading.
+2025-11-11 11:38:51,212 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:39:04,241 [ERROR] django.request: Internal Server Error: /admin/shopapp/product/import-products-csv/
+Traceback (most recent call last):
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/views.py", line 94, in sentry_wrapped_callback
+    return callback(request, *args, **kwargs)
+  File "/home/mrm/develop/python_django/18/mysite/shopapp/admin.py", line 105, in import_csv
+    Product(**row)
+    ~~~~~~~^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/models/base.py", line 545, in __init__
+    _setattr(self, field.name, rel_obj)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/models/fields/related_descriptors.py", line 291, in __set__
+    raise ValueError(
+    ...<7 lines>...
+    )
+ValueError: Cannot assign "'11.11.2025'": "Product.created_by" must be a "User" instance.
+2025-11-11 11:39:17,744 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 11:39:26,693 [ERROR] django.request: Internal Server Error: /admin/shopapp/product/import-products-csv/
+Traceback (most recent call last):
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/views.py", line 94, in sentry_wrapped_callback
+    return callback(request, *args, **kwargs)
+  File "/home/mrm/develop/python_django/18/mysite/shopapp/admin.py", line 105, in import_csv
+    Product(**row)
+    ~~~~~~~^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/models/base.py", line 545, in __init__
+    _setattr(self, field.name, rel_obj)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/models/fields/related_descriptors.py", line 291, in __set__
+    raise ValueError(
+    ...<7 lines>...
+    )
+ValueError: Cannot assign "'11.11.2025'": "Product.created_by" must be a "User" instance.
+2025-11-11 11:40:39,376 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/models.py changed, reloading.
+2025-11-11 11:40:39,767 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:48:44,636 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:48:45,032 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:49:53,973 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:49:54,361 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:50:19,049 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:50:19,417 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:50:27,805 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:50:28,205 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:50:57,146 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:50:57,543 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:51:41,771 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:51:42,172 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:52:18,288 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:52:18,714 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:52:59,001 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:52:59,382 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:53:08,791 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:53:09,186 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:53:41,063 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:53:41,483 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:53:57,095 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:53:57,493 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:54:13,084 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:54:13,442 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:54:36,334 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:54:36,712 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:55:22,985 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:55:23,351 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:55:41,004 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:55:41,393 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:55:55,932 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:55:56,285 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:56:12,935 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:56:13,334 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:56:25,852 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:56:26,243 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:56:53,159 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:56:53,526 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:57:21,462 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:57:21,801 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:57:28,086 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:57:28,432 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:59:12,407 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:59:12,792 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:59:33,289 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:59:33,642 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 12:59:38,966 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 12:59:39,364 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:00:14,911 [WARNING] django.request: Not Found: /shopapp/api/products/
+2025-11-11 13:00:21,028 [WARNING] django.request: Not Found: /shopapp/api/product/
+2025-11-11 13:10:17,631 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 13:10:18,040 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:10:47,012 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 13:10:47,415 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:11:04,049 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 13:11:04,438 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:11:28,261 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 13:11:28,633 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:11:48,307 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 13:11:48,665 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:12:00,129 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 13:12:00,533 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:12:50,160 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 13:12:50,529 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:13:17,390 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 13:13:17,767 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:13:44,681 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 13:13:45,081 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:20:45,419 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-11 13:20:45,801 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:21:43,462 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:21:43,855 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:21:58,400 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:21:58,770 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:22:14,385 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:22:14,745 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:22:57,080 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:22:57,440 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:23:28,414 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:23:28,783 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:24:07,973 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:24:08,373 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:24:28,025 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:24:28,418 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:24:52,213 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:24:52,610 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:25:14,298 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:25:14,686 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:26:01,019 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:26:01,392 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:26:15,962 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:26:16,349 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:26:28,877 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:26:29,307 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:26:56,238 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:26:56,626 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:27:04,014 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:27:04,395 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:27:26,156 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:27:26,558 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:27:45,180 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:27:45,534 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:27:57,047 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:27:57,416 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:28:14,058 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:28:14,438 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:28:53,646 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:28:54,024 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:30:05,008 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:30:05,397 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:30:28,167 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-11 13:30:28,543 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-11 13:30:46,578 [WARNING] django.request: Method Not Allowed: /ru/shop/api/products/upload_csv/
+2025-11-11 13:35:02,350 [ERROR] django.request: Internal Server Error: /ru/shop/api/products/upload_csv/
+Traceback (most recent call last):
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/sqlite3/base.py", line 360, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: NOT NULL constraint failed: shopapp_product.discount
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/views.py", line 94, in sentry_wrapped_callback
+    return callback(request, *args, **kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/home/mrm/develop/python_django/18/mysite/shopapp/views.py", line 109, in upload_csv
+    products = save_csv_products(
+        request.FILES['file'].file,
+        encoding=request.encoding,
+    )
+  File "/home/mrm/develop/python_django/18/mysite/shopapp/command.py", line 17, in save_csv_products
+    Product.objects.bulk_create(products)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/models/query.py", line 823, in bulk_create
+    returned_columns = self._batched_insert(
+        objs_without_pk,
+    ...<4 lines>...
+        unique_fields=unique_fields,
+    )
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/models/query.py", line 1896, in _batched_insert
+    self._insert(
+    ~~~~~~~~~~~~^
+        item,
+        ^^^^^
+    ...<5 lines>...
+        returning_fields=self.model._meta.db_returning_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/models/query.py", line 1868, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/models/sql/compiler.py", line 1882, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/debug_toolbar/panels/sql/tracking.py", line 231, in execute
+    return self._record(super().execute, sql, params)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/debug_toolbar/panels/sql/tracking.py", line 157, in _record
+    return method(sql, params)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/utils.py", line 1851, in runner
+    return sentry_patched_function(*args, **kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/__init__.py", line 652, in execute
+    result = real_execute(self, sql, params)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/db/backends/sqlite3/base.py", line 360, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: NOT NULL constraint failed: shopapp_product.discount
+2025-11-12 08:52:41,763 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 08:55:02,423 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 08:55:44,231 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 08:56:13,949 [WARNING] django.request: Not Found: /blog/
+2025-11-12 08:56:14,450 [WARNING] django.request: Not Found: /favicon.ico
+2025-11-12 09:06:10,054 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 09:06:13,489 [WARNING] django.request: Not Found: /blog/
+2025-11-12 09:06:15,857 [WARNING] django.request: Not Found: /blog/
+2025-11-12 09:08:13,807 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/blogapp/admin.py changed, reloading.
+2025-11-12 09:08:14,176 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 09:17:20,341 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 09:58:42,339 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 09:58:54,336 [ERROR] django.request: Internal Server Error: /blog/articles/2/
+Traceback (most recent call last):
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/views.py", line 41, in sentry_patched_render
+    return old_render(self)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/utils.py", line 1851, in runner
+    return sentry_patched_function(*args, **kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/templates.py", line 77, in rendered_content
+    return real_rendered_content.fget(self)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/response.py", line 72, in resolve_template
+    return select_template(template, using=self.using)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/loader.py", line 47, in select_template
+    raise TemplateDoesNotExist(", ".join(template_name_list), chain=chain)
+django.template.exceptions.TemplateDoesNotExist: blogapp/article_detail.html
+2025-11-12 10:03:43,614 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 10:18:20,658 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 11:44:21,792 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 12:19:42,613 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/mysite/urls.py changed, reloading.
+2025-11-12 12:19:42,992 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 12:22:08,049 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 12:23:02,808 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/mysite/urls.py changed, reloading.
+2025-11-12 12:23:03,188 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 12:23:14,663 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/mysite/urls.py changed, reloading.
+2025-11-12 12:23:15,036 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 12:23:29,804 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 12:24:12,097 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/mysite/urls.py changed, reloading.
+2025-11-12 12:24:12,492 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 12:24:32,295 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 12:25:06,828 [ERROR] django.request: Internal Server Error: /sitemap.xml
+Traceback (most recent call last):
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/views.py", line 41, in sentry_patched_render
+    return old_render(self)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/utils.py", line 1851, in runner
+    return sentry_patched_function(*args, **kwargs)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/sentry_sdk/integrations/django/templates.py", line 77, in rendered_content
+    return real_rendered_content.fget(self)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "/home/mrm/develop/python_django/.venv/lib/python3.13/site-packages/django/template/loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: sitemap.xml
+2025-11-12 12:25:30,093 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/mysite/settings.py changed, reloading.
+2025-11-12 12:25:30,480 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 12:25:41,771 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/mysite/settings.py changed, reloading.
+2025-11-12 12:25:42,152 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 12:53:00,267 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/models.py changed, reloading.
+2025-11-12 12:53:00,642 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 13:01:42,021 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/mysite/sitemaps.py changed, reloading.
+2025-11-12 13:01:42,391 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 13:03:09,058 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-12 13:03:10,000 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 13:04:10,803 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/views.py changed, reloading.
+2025-11-12 13:04:11,176 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 13:04:47,353 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/urls.py changed, reloading.
+2025-11-12 13:04:47,731 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 13:05:23,975 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/forms.py changed, reloading.
+2025-11-12 13:05:24,349 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 13:06:57,244 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-12 13:06:57,661 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 13:07:14,363 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-12 13:07:15,014 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 13:07:27,273 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/admin.py changed, reloading.
+2025-11-12 13:07:27,642 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 13:07:49,003 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/command.py changed, reloading.
+2025-11-12 13:07:49,404 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 13:08:02,994 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/command.py changed, reloading.
+2025-11-12 13:08:03,378 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 13:09:17,802 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/command.py changed, reloading.
+2025-11-12 13:09:18,946 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 13:16:20,410 [INFO] django.utils.autoreload: /home/mrm/develop/python_django/18/mysite/shopapp/sitemap.py changed, reloading.
+2025-11-12 13:16:20,775 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 13:16:26,205 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-11-12 13:17:17,450 [WARNING] django.request: Not Found: /products/latest/feed/
+2025-11-12 13:17:36,101 [WARNING] django.request: Not Found: /shopapp/products/latest/feed/

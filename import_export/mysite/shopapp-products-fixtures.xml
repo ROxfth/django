@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<django-objects version="1.0">
+    <object model="shopapp.product" pk="1">
+        <field name="name" type="CharField">laptop</field>
+        <field name="description" type="TextField">laptop - это ультратонкий, лёгкий и мощный ноутбук, созданный для
+            работы и путешествий. Корпус из алюминиевого сплава весит всего 1,3 кг, а толщина — 16,9 мм, что делает
+            устройство удобным для повседневного ношения.
+
+            Характеристики:
+
+            💡 Дисплей: 14" OLED, 2.8K (2880×1800), 90 Гц, 100% DCI-P3
+
+            ⚙️ Процессор: Intel Core i7-1360P (12-ядерный, до 5.0 ГГц)
+
+            🧠 Память: 16 ГБ LPDDR5
+
+            💾 Накопитель: 1 ТБ SSD NVMe
+
+            🎮 Графика: Intel Iris Xe
+
+            🔋 Батарея: до 14 часов автономной работы
+
+            🔈 Аудио: Harman Kardon, Dolby Atmos
+
+            ⚡ Порты: 2× Thunderbolt 4, HDMI 2.1, USB-A 3.2, 3.5 мм аудио, microSD
+
+            🧭 ОС: Windows 11 Home
+        </field>
+        <field name="price" type="DecimalField">5654.00</field>
+        <field name="discount" type="SmallIntegerField">0</field>
+        <field name="created_at" type="DateTimeField">2025-10-01T13:58:56.159851+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">1</field>
+        <field name="preview" type="FileField"></field>
+    </object>
+    <object model="shopapp.product" pk="2">
+        <field name="name" type="CharField">desktop</field>
+        <field name="description" type="TextField"></field>
+        <field name="price" type="DecimalField">4552.00</field>
+        <field name="discount" type="SmallIntegerField">10</field>
+        <field name="created_at" type="DateTimeField">2025-10-01T13:58:56.159851+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">1</field>
+        <field name="preview" type="FileField"></field>
+    </object>
+    <object model="shopapp.product" pk="3">
+        <field name="name" type="CharField">smartphone</field>
+        <field name="description" type="TextField">Флагманский смартфон 2025 года.</field>
+        <field name="price" type="DecimalField">442.00</field>
+        <field name="discount" type="SmallIntegerField">10</field>
+        <field name="created_at" type="DateTimeField">2025-10-01T13:58:56.159851+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">1</field>
+        <field name="preview" type="FileField"></field>
+    </object>
+    <object model="shopapp.product" pk="4">
+        <field name="name" type="CharField">34aerga</field>
+        <field name="description" type="TextField">adrgaedrbv44444444444444</field>
+        <field name="price" type="DecimalField">234.00</field>
+        <field name="discount" type="SmallIntegerField">1000</field>
+        <field name="created_at" type="DateTimeField">2025-10-08T15:56:53.490904+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">1</field>
+        <field name="preview" type="FileField">products/product_4/preview/i.jpeg</field>
+    </object>
+    <object model="shopapp.product" pk="5">
+        <field name="name" type="CharField">Phone</field>
+        <field name="description" type="TextField">super phone(great)</field>
+        <field name="price" type="DecimalField">1234.00</field>
+        <field name="discount" type="SmallIntegerField">0</field>
+        <field name="created_at" type="DateTimeField">2025-10-09T08:38:42.832587+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">1</field>
+        <field name="preview" type="FileField"></field>
+    </object>
+    <object model="shopapp.product" pk="6">
+        <field name="name" type="CharField">Phone 2</field>
+        <field name="description" type="TextField">Phone 2 super</field>
+        <field name="price" type="DecimalField">995.35</field>
+        <field name="discount" type="SmallIntegerField">5</field>
+        <field name="created_at" type="DateTimeField">2025-10-09T11:54:35.035290+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">1</field>
+        <field name="preview" type="FileField">products/product_6/preview/1.jpeg</field>
+    </object>
+    <object model="shopapp.product" pk="7">
+        <field name="name" type="CharField">Tabet</field>
+        <field name="description" type="TextField">Tabet super-puper</field>
+        <field name="price" type="DecimalField">1000.99</field>
+        <field name="discount" type="SmallIntegerField">50</field>
+        <field name="created_at" type="DateTimeField">2025-10-09T11:57:29.729393+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">1</field>
+        <field name="preview" type="FileField"></field>
+    </object>
+    <object model="shopapp.product" pk="8">
+        <field name="name" type="CharField">Phone 6</field>
+        <field name="description" type="TextField">Самый новый телефон</field>
+        <field name="price" type="DecimalField">1234.00</field>
+        <field name="discount" type="SmallIntegerField">10</field>
+        <field name="created_at" type="DateTimeField">2025-10-16T13:53:02.574866+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">1</field>
+        <field name="preview" type="FileField"></field>
+    </object>
+    <object model="shopapp.product" pk="9">
+        <field name="name" type="CharField">Phone 6</field>
+        <field name="description" type="TextField">Самый новый телефон</field>
+        <field name="price" type="DecimalField">1234.00</field>
+        <field name="discount" type="SmallIntegerField">10</field>
+        <field name="created_at" type="DateTimeField">2025-10-16T13:53:12.126773+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">1</field>
+        <field name="preview" type="FileField"></field>
+    </object>
+    <object model="shopapp.product" pk="11">
+        <field name="name" type="CharField">Phone 22</field>
+        <field name="description" type="TextField">плохой телефон</field>
+        <field name="price" type="DecimalField">122.00</field>
+        <field name="discount" type="SmallIntegerField">70</field>
+        <field name="created_at" type="DateTimeField">2025-10-16T14:15:10.256552+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">1</field>
+        <field name="preview" type="FileField"></field>
+    </object>
+    <object model="shopapp.product" pk="12">
+        <field name="name" type="CharField">laptop 5</field>
+        <field name="description" type="TextField">laptop 5</field>
+        <field name="price" type="DecimalField">1000.00</field>
+        <field name="discount" type="SmallIntegerField">20</field>
+        <field name="created_at" type="DateTimeField">2025-10-16T14:17:52.437332+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">1</field>
+        <field name="preview" type="FileField"></field>
+    </object>
+    <object model="shopapp.product" pk="14">
+        <field name="name" type="CharField">EWF</field>
+        <field name="description" type="TextField">sfsrt</field>
+        <field name="price" type="DecimalField">3425.00</field>
+        <field name="discount" type="SmallIntegerField">4</field>
+        <field name="created_at" type="DateTimeField">2025-10-29T13:44:41.404261+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">1</field>
+        <field name="preview" type="FileField"></field>
+    </object>
+    <object model="shopapp.product" pk="15">
+        <field name="name" type="CharField">Smartphone 1</field>
+        <field name="description" type="TextField">
+            <None></None>
+        </field>
+        <field name="price" type="DecimalField">199.00</field>
+        <field name="discount" type="SmallIntegerField">10</field>
+        <field name="created_at" type="DateTimeField">2025-11-05T13:37:07.533054+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">1</field>
+        <field name="preview" type="FileField"></field>
+    </object>
+    <object model="shopapp.product" pk="16">
+        <field name="name" type="CharField">Smartphone 2</field>
+        <field name="description" type="TextField">
+            <None></None>
+        </field>
+        <field name="price" type="DecimalField">299.00</field>
+        <field name="discount" type="SmallIntegerField">10</field>
+        <field name="created_at" type="DateTimeField">2025-11-05T13:37:07.533219+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">1</field>
+        <field name="preview" type="FileField"></field>
+    </object>
+    <object model="shopapp.product" pk="17">
+        <field name="name" type="CharField">Smartphone 3</field>
+        <field name="description" type="TextField">
+            <None></None>
+        </field>
+        <field name="price" type="DecimalField">999.00</field>
+        <field name="discount" type="SmallIntegerField">10</field>
+        <field name="created_at" type="DateTimeField">2025-11-05T13:37:07.533293+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">1</field>
+        <field name="preview" type="FileField"></field>
+    </object>
+</django-objects>
