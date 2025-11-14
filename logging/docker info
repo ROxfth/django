@@ -1,0 +1,63 @@
+               Образы (Images)
+Команда	                                   Описание
+docker build -t myapp .	                Собрать образ из Dockerfile (в текущей папке).
+docker images	                        Посмотреть список всех образов.
+docker rmi myapp	                    Удалить образ myapp.
+docker pull python:3.13	                Скачать образ из Docker Hub.
+docker tag myapp myuser/myapp:latest	Присвоить тег (например, для публикации).
+docker push myuser/myapp:latest	        Отправить образ в Docker Hub.
+
+               Контейнеры (Containers)
+Команда	                                    Описание
+docker run -d -p 8000:8000 myapp	Запустить контейнер в фоне и пробросить порт 8000.
+docker ps	                Посмотреть запущенные контейнеры.
+docker ps -a	            Посмотреть все контейнеры (в том числе остановленные).
+docker stop myapp	        Остановить контейнер.
+docker start myapp	        Запустить ранее остановленный контейнер.
+docker restart myapp	    Перезапустить контейнер.
+docker rm myapp	            Удалить контейнер.
+docker logs myapp	        Посмотреть логи контейнера.
+docker exec -it myapp bash	Войти внутрь контейнера в интерактивном режиме.
+
+              Томa (Volumes) — хранилище данных
+Команда	                                    Описание
+docker volume create mydata	            Создать том.
+docker volume ls	                    Посмотреть все тома.
+docker volume rm mydata	                Удалить том.
+docker run -v mydata:/app/data myapp	Смонтировать том в контейнер.
+docker run -v $(pwd):/app myapp	        Смонтировать текущую директорию в контейнер.
+
+              Сети (Networks)
+Команда	                                            Описание
+docker network ls	                            Список сетей.
+docker network create mynet	                    Создать сеть.
+docker run -d --network mynet --name web myapp	Запустить контейнер в сети mynet.
+docker network connect mynet db	                Подключить контейнер db к сети mynet.
+
+                  Docker Compose
+Команда	                        Описание
+docker compose up	    Собрать и запустить все сервисы из docker-compose.yml.
+docker compose up -d	Запустить в фоне.
+docker compose down	    Остановить и удалить контейнеры, сети, тома.
+docker compose build	Пересобрать образы.
+docker compose logs	    Посмотреть логи всех сервисов.
+docker compose ps	    Список сервисов и их состояние.
+
+               Очистка системы
+Команда	                           Описание
+docker system prune	     Удалить всё неиспользуемое (контейнеры, образы, кэш).
+docker image prune	     Удалить неиспользуемые образы.
+docker container prune	 Удалить остановленные контейнеры.
+docker volume prune	     Удалить неиспользуемые тома.
+docker system df	     Посмотреть, сколько места занимают образы/контейнеры.
+
+                 Отладка и информация
+Команда	                       Описание
+docker inspect myapp	Подробная информация об образе или контейнере.
+docker stats	        Просмотр использования CPU, памяти, сети и диска.
+docker top myapp	    Посмотреть процессы, запущенные в контейнере.
+docker history myapp	История сборки образа.
+
+
+docker plugin install grafana/loki-docker-driver:latest --alias loki --grant-all-permissions - установка плагинов grafana/loki
+docker plugin ls - проверка плагина
