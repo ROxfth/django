@@ -21,6 +21,10 @@ python manage.py compilemessages - компиляция смс для перев
 python manage.py create_order - создание таблицы в бд
 python manage.py update_order - добавление инфо к уже существ табл из файла update_order
 
+python manage.py dumpdata shopapp.Product > shopapp-products-fixtures.json - вывод данных в файл.json
+python manage.py dumpdata --format xml shopapp.Product > shopapp-products-fixtures.xml - вывод данных в файл.xml
+python manage.py loaddata shopapp-products-fixtures.xml - выгрузка данных из файла
+
 python manage.py help - открывает меню с помощью
     [auth]
         changepassword  - позволяет изменить пароль пользователя (спросит имя пользователя, потом новый пароль).
